@@ -134,6 +134,8 @@ export interface BlogFrontmatter {
   cover: string;
   coverAlt: string;
   keywords?: string[];
+  /** Servicios que trata el post (slugs), además de los que enlaza en el cuerpo. */
+  services?: string[];
 }
 
 export interface BlogPost extends BlogFrontmatter {

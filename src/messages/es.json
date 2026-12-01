@@ -155,7 +155,8 @@
     "ctaContact": "Solicitar información",
     "faqTitle": "Preguntas frecuentes",
     "relatedTitle": "Otros servicios",
-    "keywordsLabel": "También buscado como"
+    "keywordsLabel": "También buscado como",
+    "relatedPostsTitle": "Artículos sobre este servicio"
   },
   "BlogPage": {
     "title": "Blog de salud",

@@ -81,3 +81,17 @@ export function getAllPosts(locale: Locale): BlogPost[] {
 export function getRecentPosts(locale: Locale, count = 3): BlogPost[] {
   return getAllPosts(locale).slice(0, count);
 }
+
+
+/**
+ * Posts que tratan un servicio: los que lo declaran en `services` del
+ * frontmatter o lo enlazan en el cuerpo (/services/<slug>). Alimenta el bloque
+ * «Artículos sobre este servicio» (enlace servicio → post), para que ningún
+ * post dependa solo del blog para que Google lo encuentre.
+ */
+export function getPostsForService(serviceSlug: string, locale: Locale): BlogPost[] {
+  const link = new RegExp(`/services/${serviceSlug}(?![\\w-])`);
+  return getAllPosts(locale).filter(
+    (p) => p.services?.includes(serviceSlug) || link.test(p.content),
+  );
+}
