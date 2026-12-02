@@ -29,10 +29,18 @@ export const HOME_FAQS: ServiceFaq[] = [
   {
     question: "¿Qué servicios ofrecen?",
     answer:
-      "Consultas de medicina general, control de diabetes, presión y colesterol, análisis de sangre, ginecología básica, pruebas de embarazo, ultrasonido, vacunas, exámenes de inmigración I-693 y DOT, suturas y cirugías menores. La lista completa está en la página de servicios.",
+      "Consultas de medicina general, control de diabetes, presión y colesterol, análisis de sangre, ginecología básica, pruebas de embarazo, ultrasonido, vacunas, examen DOT, examen de inmigración I-693 (temporalmente pausado hasta nuevo aviso), suturas y cirugías menores. La lista completa está en la página de servicios.",
     questionEn: "What services do you offer?",
     answerEn:
-      "General medicine visits, diabetes, blood pressure and cholesterol care, blood tests, basic gynecology, pregnancy tests, ultrasound, vaccines, I-693 immigration and DOT exams, stitches and minor surgery. The full list is on the services page.",
+      "General medicine visits, diabetes, blood pressure and cholesterol care, blood tests, basic gynecology, pregnancy tests, ultrasound, vaccines, DOT exams, I-693 immigration exams (temporarily paused until further notice), stitches and minor surgery. The full list is on the services page.",
+  },
+  {
+    question: "¿Atienden a niños y adolescentes?",
+    answer:
+      "Sí, también vemos a los más chicos de la casa. Si tu hijo amanece con calentura, tos, mocos o le duele la garganta, lo revisamos sin cita y, cuando hace falta, le hacemos la prueba rápida de estreptococo en la misma visita. Además llenamos el chequeo físico que piden la escuela, la guardería o el equipo deportivo: trae la forma que te dieron y el registro de vacunas.",
+    questionEn: "Do you see children and teens?",
+    answerEn:
+      "Yes, we see the youngest in the family too. If your child wakes up with a fever, cough, runny nose or a sore throat, we check them without an appointment and, when it's needed, run the rapid strep test during the same visit. We also complete the physical that school, daycare or the sports team asks for: bring the form they gave you and the immunization record.",
   },
   {
     question: "¿Dónde están ubicados?",
