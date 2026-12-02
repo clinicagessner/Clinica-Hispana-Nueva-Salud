@@ -12,14 +12,25 @@ Propiedad: `https://www.hispananuevasalud.com/` (prefijo de URL), cuenta **clini
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 100 — cambios del 2026-11-30 (devueltas por error de GSC el 29/11)  📨 ENVIADA 01/12/2026
+## Tanda 100 — cambios del 2026-11-30 (devueltas por error de GSC el 29/11)
 
 - [ ] https://www.hispananuevasalud.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-30
 - [ ] https://www.hispananuevasalud.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-30
-- [ ] https://www.hispananuevasalud.com/  — cambiada 2026-11-30
-- [ ] https://www.hispananuevasalud.com/en  — cambiada 2026-11-30
 - [ ] https://www.hispananuevasalud.com/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
 - [ ] https://www.hispananuevasalud.com/en/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
+
+## Tanda 105 — cambios del 2026-12-02 (análisis diario: FAQ de niños e I-693 pausado en la home, título de ultrasonido y del post de salud de la mujer)  📨 ENVIADA 02/12/2026
+
+- [ ] https://www.hispananuevasalud.com/  — cambiada 2026-12-02 (FAQ de niños e I-693 pausado)
+- [ ] https://www.hispananuevasalud.com/en  — cambiada 2026-12-02 (FAQ de niños e I-693 pausado)
+- [ ] https://www.hispananuevasalud.com/services/ultrasonido  — cambiada 2026-12-02
+- [ ] https://www.hispananuevasalud.com/en/services/ultrasonido  — cambiada 2026-12-02
+- [ ] https://www.hispananuevasalud.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-02
+- [ ] https://www.hispananuevasalud.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-02
+- [ ] https://www.hispananuevasalud.com/services  — cambiada 2026-12-02
+- [ ] https://www.hispananuevasalud.com/en/services  — cambiada 2026-12-02
+- [ ] https://www.hispananuevasalud.com/blog  — cambiada 2026-12-02
+- [ ] https://www.hispananuevasalud.com/en/blog  — cambiada 2026-12-02
 
 ## Tanda 101
 
@@ -66,7 +77,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispananuevasalud.com/en/services/infecciones-urinarias  — cambiada 2026-10-16 · desconocida · pedida 2026-10-19 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/salud-hombre  — cambiada 2026-10-29 · desconocida · pedida 2026-10-31 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-11-03 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/ultrasonido  — cambiada 2026-10-29 · descubierta sin indexar · pedida 2026-10-31 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
