@@ -2559,16 +2559,16 @@ That's a job for 911, not the clinic. Heavy chest pressure along with breathless
     icon: "ScanLine",
     title: "Ultrasonido y Ecografía",
     titleEn: "Ultrasound & Sonography",
-    metaTitle: "Ultrasonido en Houston, TX | Clínica Hispana Nueva Salud",
-    metaTitleEn: "Ultrasound in Houston, TX | Clínica Hispana Nueva Salud",
+    metaTitle: "Ultrasonido y Ecosonograma Sin Cita en Houston, TX",
+    metaTitleEn: "Walk-In Ultrasound & Sonogram in Houston, TX",
     shortDescription:
       "Ultrasonidos diagnósticos y de embarazo con equipo moderno y atención en español.",
     shortDescriptionEn:
       "Diagnostic and pregnancy ultrasounds with modern equipment and care in Spanish.",
     description:
-      "Ultrasonido y ecografía en Houston, TX: abdominal, pélvico y de embarazo. En español, con precios accesibles. Sin cita y sin seguro médico.",
+      "Ultrasonido y ecosonograma (ecografía) en Houston, TX: abdominal, pélvico y de embarazo. En español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "Ultrasound and sonography in Houston, TX: abdominal, pelvic and pregnancy. In Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Ultrasound and sonogram in Houston, TX: abdominal, pelvic and pregnancy. In Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "ultrasonido houston",
       "ecografia houston español",
