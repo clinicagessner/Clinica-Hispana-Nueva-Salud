@@ -1,6 +1,7 @@
 ---
 title: "Salud de la mujer en Houston: servicios de ginecología"
-description: "Qué revisiones de salud de la mujer te tocan según tu edad (papanicolaou, VPH, mamografía, ETS) y cuáles hacemos en Houston, en español y sin cita."
+metaTitle: "Papanicolaou cerca de ti en Houston: qué revisión te toca"
+description: "Papanicolaou cerca de ti en Houston, en español y sin cita: qué revisiones de la mujer te tocan según tu edad (VPH, mamografía, ETS) y cuáles hacemos."
 date: "2026-04-25"
 updated: "2026-09-25"
 author: "Equipo médico de Clínica Hispana Nueva Salud"

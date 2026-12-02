@@ -1,6 +1,7 @@
 ---
 title: "Women's health in Houston: gynecology services"
-description: "Which women's health screenings you need at your age (Pap, HPV, mammogram, STDs) and which we offer in Houston, in Spanish with no appointment."
+metaTitle: "Pap smear near you in Houston: which screening you need"
+description: "Pap smear near you in Houston, in Spanish with no appointment: which women's health screenings you need at your age (HPV, mammogram, STDs) and which we offer."
 date: "2026-04-25"
 updated: "2026-09-25"
 author: "Clínica Hispana Nueva Salud Medical Team"
