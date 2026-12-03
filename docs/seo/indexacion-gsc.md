@@ -6,7 +6,7 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispananuevasalud.com/` (prefijo de URL), cuenta **clinicahispananuevasalud@gmail.com**. Límite: 10 peticiones al día.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-02; URL Inspection API, datos de hoy 2026-12-02):** 75 de 106 URLs del sitemap indexadas · 31 sin indexar (13 descubierta sin indexar · 10 desconocida · 8 rastreada sin indexar).
+**Estado (actualizado 2026-12-03; URL Inspection API, datos ANTIGUOS del 2026-12-02: antiguos (2026-12-02): --sin-fetch):** 75 de 106 URLs del sitemap indexadas · 31 sin indexar (13 descubierta sin indexar · 10 desconocida · 8 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 15 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 19 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
@@ -19,7 +19,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispananuevasalud.com/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
 - [ ] https://www.hispananuevasalud.com/en/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
 
-## Tanda 105 — cambios del 2026-12-02 (análisis diario: FAQ de niños e I-693 pausado en la home, título de ultrasonido y del post de salud de la mujer)  📨 ENVIADA 02/12/2026
+## Tanda 105 — cambios del 2026-12-02 (análisis diario: FAQ de niños e I-693 pausado en la home, título de ultrasonido y del post de salud de la mujer)  📨 ENVIADA 03/12/2026
 
 - [ ] https://www.hispananuevasalud.com/  — cambiada 2026-12-02 (FAQ de niños e I-693 pausado)
 - [ ] https://www.hispananuevasalud.com/en  — cambiada 2026-12-02 (FAQ de niños e I-693 pausado)
