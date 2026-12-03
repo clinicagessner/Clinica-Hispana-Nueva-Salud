@@ -19,18 +19,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispananuevasalud.com/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
 - [ ] https://www.hispananuevasalud.com/en/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
 
-## Tanda 105 — cambios del 2026-12-02 (análisis diario: FAQ de niños e I-693 pausado en la home, título de ultrasonido y del post de salud de la mujer)  📨 ENVIADA 03/12/2026
+## Tanda 105 — cambios del 2026-12-02 (análisis diario: FAQ de niños e I-693 pausado en la home, título de ultrasonido y del post de salud de la mujer)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.hispananuevasalud.com/  — cambiada 2026-12-02 (FAQ de niños e I-693 pausado)
-- [ ] https://www.hispananuevasalud.com/en  — cambiada 2026-12-02 (FAQ de niños e I-693 pausado)
-- [ ] https://www.hispananuevasalud.com/services/ultrasonido  — cambiada 2026-12-02
-- [ ] https://www.hispananuevasalud.com/en/services/ultrasonido  — cambiada 2026-12-02
-- [ ] https://www.hispananuevasalud.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-02
-- [ ] https://www.hispananuevasalud.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-02
-- [ ] https://www.hispananuevasalud.com/services  — cambiada 2026-12-02
-- [ ] https://www.hispananuevasalud.com/en/services  — cambiada 2026-12-02
-- [ ] https://www.hispananuevasalud.com/blog  — cambiada 2026-12-02
-- [ ] https://www.hispananuevasalud.com/en/blog  — cambiada 2026-12-02
+- [x] https://www.hispananuevasalud.com/  — cambiada 2026-12-02 (FAQ de niños e I-693 pausado)
+- [x] https://www.hispananuevasalud.com/en  — cambiada 2026-12-02 (FAQ de niños e I-693 pausado)
+- [x] https://www.hispananuevasalud.com/services/ultrasonido  — cambiada 2026-12-02
+- [x] https://www.hispananuevasalud.com/en/services/ultrasonido  — cambiada 2026-12-02
+- [x] https://www.hispananuevasalud.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-02
+- [x] https://www.hispananuevasalud.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-02
+- [x] https://www.hispananuevasalud.com/services  — cambiada 2026-12-02
+- [x] https://www.hispananuevasalud.com/en/services  — cambiada 2026-12-02
+- [x] https://www.hispananuevasalud.com/blog  — cambiada 2026-12-02
+- [x] https://www.hispananuevasalud.com/en/blog  — cambiada 2026-12-02
 
 ## Tanda 106
 
