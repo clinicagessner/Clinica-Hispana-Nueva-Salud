@@ -13,14 +13,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 100 — cambios del 2026-11-30 (devueltas por error de GSC el 29/11)  📨 ENVIADA 04/12/2026
+## Tanda 100 — cambios del 2026-11-30 (devueltas por error de GSC el 29/11)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
 
-- [ ] https://www.hispananuevasalud.com/blog/recien-diagnosticado-diabetes-primeros-pasos  — cambiada 2026-12-04 (post del blog semanal)
-- [ ] https://www.hispananuevasalud.com/en/blog/recien-diagnosticado-diabetes-primeros-pasos  — cambiada 2026-12-04 (post del blog semanal)
-- [ ] https://www.hispananuevasalud.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-30
-- [ ] https://www.hispananuevasalud.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-30
-- [ ] https://www.hispananuevasalud.com/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
-- [ ] https://www.hispananuevasalud.com/en/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
+- [x] https://www.hispananuevasalud.com/blog/recien-diagnosticado-diabetes-primeros-pasos  — cambiada 2026-12-04 (post del blog semanal)
+- [x] https://www.hispananuevasalud.com/en/blog/recien-diagnosticado-diabetes-primeros-pasos  — cambiada 2026-12-04 (post del blog semanal)
+- [x] https://www.hispananuevasalud.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-30
+- [x] https://www.hispananuevasalud.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-30
+- [x] https://www.hispananuevasalud.com/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
+- [x] https://www.hispananuevasalud.com/en/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
 
 ## Tanda 106
 
