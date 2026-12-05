@@ -6,21 +6,12 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispananuevasalud.com/` (prefijo de URL), cuenta **clinicahispananuevasalud@gmail.com**. Límite: 10 peticiones al día.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-04; URL Inspection API, datos ANTIGUOS del 2026-12-02: antiguos (2026-12-02): --sin-fetch):** 75 de 106 URLs del sitemap indexadas · 31 sin indexar (13 descubierta sin indexar · 10 desconocida · 8 rastreada sin indexar).
+**Estado (actualizado 2026-12-05; URL Inspection API, datos ANTIGUOS del 2026-12-02: antiguos (2026-12-02): --sin-fetch):** 75 de 108 URLs del sitemap indexadas · 33 sin indexar (13 descubierta sin indexar · 10 desconocida · 8 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 15 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 19 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
-
-## Tanda 100 — cambios del 2026-11-30 (devueltas por error de GSC el 29/11)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
-
-- [x] https://www.hispananuevasalud.com/blog/recien-diagnosticado-diabetes-primeros-pasos  — cambiada 2026-12-04 (post del blog semanal)
-- [x] https://www.hispananuevasalud.com/en/blog/recien-diagnosticado-diabetes-primeros-pasos  — cambiada 2026-12-04 (post del blog semanal)
-- [x] https://www.hispananuevasalud.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-30
-- [x] https://www.hispananuevasalud.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-30
-- [x] https://www.hispananuevasalud.com/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
-- [x] https://www.hispananuevasalud.com/en/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
 
 ## Tanda 106
 
@@ -330,6 +321,15 @@ Al pedir una tanda: marcar las casillas y poner `✅ PEDIDA dd/mm/aaaa` en su en
 - [x] https://www.hispananuevasalud.com/en  — cambiada 2026-11-27
 - [x] https://www.hispananuevasalud.com/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-27
 - [x] https://www.hispananuevasalud.com/en/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-27
+
+## Tanda 100 — cambios del 2026-11-30 (devueltas por error de GSC el 29/11)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
+
+- [x] https://www.hispananuevasalud.com/blog/recien-diagnosticado-diabetes-primeros-pasos  — cambiada 2026-12-04 (post del blog semanal)
+- [x] https://www.hispananuevasalud.com/en/blog/recien-diagnosticado-diabetes-primeros-pasos  — cambiada 2026-12-04 (post del blog semanal)
+- [x] https://www.hispananuevasalud.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-30
+- [x] https://www.hispananuevasalud.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-30
+- [x] https://www.hispananuevasalud.com/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
+- [x] https://www.hispananuevasalud.com/en/blog/hablar-salud-intima-hombre-consulta-espanol  — cambiada 2026-11-30
 
 ## Tanda 105 — cambios del 2026-12-02 (análisis diario: FAQ de niños e I-693 pausado en la home, título de ultrasonido y del post de salud de la mujer)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
