@@ -112,5 +112,11 @@ export function getLocalizedPromotion(
       en && promo.includesEn?.length ? promo.includesEn : promo.includes,
     alt: en && promo.altEn ? promo.altEn : promo.alt,
     image: promotionImagePath(promo.slug),
+    whatsapp: promo.whatsapp
+      ? {
+          url: `https://wa.me/${promo.whatsapp.number}?text=${encodeURIComponent(promo.whatsapp.text)}`,
+          label: en ? promo.whatsapp.labelEn : promo.whatsapp.label,
+        }
+      : null,
   };
 }
