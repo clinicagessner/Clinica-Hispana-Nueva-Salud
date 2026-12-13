@@ -151,7 +151,7 @@ export default async function WalkInPage({
       />
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-linear-to-br from-blue-primary via-blue-dark to-blue-deep py-20 text-sky-bg lg:py-28">
+      <section className="relative overflow-hidden bg-linear-to-br from-blue-primary via-blue-dark to-blue-deep py-10 text-sky-bg sm:py-20 lg:py-28">
         <div
           aria-hidden
           className="pointer-events-none absolute -right-20 -top-16 h-96 w-96 rounded-full bg-radial from-teal/15 to-transparent to-70%"
@@ -193,7 +193,7 @@ export default async function WalkInPage({
       </section>
 
       {/* Beneficios */}
-      <section className="bg-linear-to-b from-cloud to-sky-bg py-20 lg:py-24">
+      <section className="bg-linear-to-b from-cloud to-sky-bg pt-12 pb-20 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-center font-heading text-3xl font-extrabold tracking-tight text-slate-dark">
             {c.benefitsTitle}

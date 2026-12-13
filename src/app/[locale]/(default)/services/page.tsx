@@ -73,7 +73,7 @@ export default async function ServicesPage({
       />
 
       {/* Encabezado */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-cloud to-sky-bg py-16 lg:py-20">
+      <section className="relative overflow-hidden bg-gradient-to-b from-cloud to-sky-bg py-8 sm:py-16 lg:py-20">
         <div
           aria-hidden
           className="pointer-events-none absolute -right-20 -top-20 h-80 w-80 rounded-full bg-radial from-blue-soft/15 to-transparent to-70%"
@@ -95,7 +95,7 @@ export default async function ServicesPage({
       </section>
 
       {/* Grid + filtro */}
-      <section className="bg-cloud py-14 lg:py-20">
+      <section className="bg-cloud pt-8 pb-14 sm:py-14 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <ServicesFilter services={services} categories={categories} />
         </div>

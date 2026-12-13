@@ -143,7 +143,7 @@ export default async function ServiceDetailPage({
       />
 
       {/* Hero del servicio (foto del servicio de fondo + overlay verde) */}
-      <section className="relative isolate overflow-hidden bg-gradient-to-br from-blue-deep via-blue-dark to-blue-deep py-16 text-sky-bg lg:py-20">
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-blue-deep via-blue-dark to-blue-deep pt-4 pb-10 text-sky-bg sm:py-16 lg:py-20">
         {hasServiceImage(slug) ? (
           <>
             {/* <img> nativo con srcSet: con `images.unoptimized` next/image
@@ -179,9 +179,9 @@ export default async function ServiceDetailPage({
             {t("backToServices")}
           </Link>
 
-          <div className="mt-6 flex flex-col gap-5 lg:flex-row lg:items-start lg:gap-6">
-            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-white/10 text-teal-light">
-              <ServiceIcon name={l.icon} className="h-8 w-8" />
+          <div className="mt-2 flex flex-col gap-4 sm:mt-6 sm:gap-5 lg:flex-row lg:items-start lg:gap-6">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/10 text-teal-light sm:h-16 sm:w-16">
+              <ServiceIcon name={l.icon} className="h-6 w-6 sm:h-8 sm:w-8" />
             </span>
             <div>
               <span className="text-xs font-semibold uppercase tracking-[0.25em] text-teal-light">
@@ -214,7 +214,7 @@ export default async function ServiceDetailPage({
       </section>
 
       {/* Contenido */}
-      <section className="bg-cloud py-16 lg:py-20">
+      <section className="bg-cloud pt-10 pb-16 sm:py-16 lg:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-8">
             {/* Features */}

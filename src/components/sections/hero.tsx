@@ -98,7 +98,7 @@ export async function Hero() {
       </div>
 
       {/* Contenido anclado abajo */}
-      <div className="relative mx-auto w-full max-w-6xl px-5 pb-14 pt-40 sm:px-6 sm:pb-20">
+      <div className="relative mx-auto w-full max-w-6xl px-5 pb-14 pt-24 sm:px-6 sm:pb-20 sm:pt-40">
         <div className="max-w-2xl text-center sm:text-left">
           <span className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/15 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-white backdrop-blur">
             <span className="h-2 w-2 animate-pulse rounded-full bg-success" />

@@ -102,7 +102,7 @@ export default async function BlogPostPage({
       <JsonLdBlogPosting post={post} url={url} locale={loc} />
 
       {/* Hero del post (foto de portada si existe + overlay verde) */}
-      <section className="relative isolate overflow-hidden bg-gradient-to-br from-blue-deep via-blue-dark to-blue-deep py-16 text-sky-bg lg:py-20">
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-blue-deep via-blue-dark to-blue-deep pt-4 pb-10 text-sky-bg sm:py-16 lg:py-20">
         {post.hasCover ? (
           <>
             <Image
@@ -137,7 +137,7 @@ export default async function BlogPostPage({
             {t("backToBlog")}
           </Link>
 
-          <span className="mt-6 inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-white">
+          <span className="mt-2 inline-block rounded-full sm:mt-6 bg-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-white">
             {post.category}
           </span>
           <h1 className="mt-4 font-heading text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
@@ -175,7 +175,7 @@ export default async function BlogPostPage({
       </section>
 
       {/* Contenido */}
-      <section className="bg-cloud py-14 lg:py-20">
+      <section className="bg-cloud pt-8 pb-14 sm:py-14 lg:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           {I693_POST_SLUGS.includes(slug) && (
             <AvisoPausaI693 locale={loc} className="mb-6" />

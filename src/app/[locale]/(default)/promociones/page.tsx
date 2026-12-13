@@ -89,7 +89,7 @@ export default async function PromotionsPage({
       <JsonLdFaqPage faqs={faqs} />
 
       {/* Encabezado compacto */}
-      <section className="bg-linear-to-b from-cloud to-sky-bg pb-12 pt-10 lg:pb-16 lg:pt-14">
+      <section className="bg-linear-to-b from-cloud to-sky-bg pb-8 pt-4 sm:pb-12 sm:pt-10 lg:pb-16 lg:pt-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Link
             href="/"
@@ -99,7 +99,7 @@ export default async function PromotionsPage({
             {t("backToHome")}
           </Link>
 
-          <Reveal className="mt-8 max-w-2xl">
+          <Reveal className="mt-2 max-w-2xl sm:mt-8">
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-accent">
               {t("eyebrow")}
             </p>
