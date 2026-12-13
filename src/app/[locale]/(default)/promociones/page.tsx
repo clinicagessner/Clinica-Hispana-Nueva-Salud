@@ -93,7 +93,7 @@ export default async function PromotionsPage({
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Link
             href="/"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-blue-dark transition-colors hover:text-blue-primary"
+            className="inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-blue-dark transition-colors hover:text-blue-primary"
           >
             <ArrowLeft className="h-4 w-4" />
             {t("backToHome")}

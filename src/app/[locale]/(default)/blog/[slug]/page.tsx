@@ -131,7 +131,7 @@ export default async function BlogPostPage({
         <div className="relative mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-sky-bg/70 hover:text-white"
+            className="flex min-h-11 w-fit items-center gap-1.5 text-sm font-medium text-sky-bg/70 hover:text-white"
           >
             <ArrowLeft className="h-4 w-4" />
             {t("backToBlog")}

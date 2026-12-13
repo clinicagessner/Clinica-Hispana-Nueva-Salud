@@ -4,14 +4,29 @@ import { useEffect, useState } from "react";
 import { ArrowUp, Navigation, Phone } from "lucide-react";
 import { WhatsappLogoIcon } from "@phosphor-icons/react/dist/ssr";
 import { useTranslations } from "next-intl";
+import { usePathname } from "@/i18n/navigation";
 import { CONTACT_INFO } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
+/**
+ * Accesos rápidos a llamar, WhatsApp y cómo llegar.
+ *
+ * - Móvil: barra fija abajo, con texto. Los tres círculos tapaban texto y
+ *   botones al deslizar; la barra reserva su propio espacio al final.
+ * - md+: las pastillas flotantes de siempre, a la derecha.
+ *
+ * Si la página ya enseña esos botones en la cabecera (`data-hero-cta`), la
+ * barra espera a que salgan de pantalla para no repetirlos.
+ */
 export function FloatingButtons() {
+  const pathname = usePathname();
   const t = useTranslations("Floating");
   const tc = useTranslations("Common");
   const [scrolled, setScrolled] = useState(false);
   const [pastHero, setPastHero] = useState(false);
+  // Se guarda con la ruta: al navegar, el valor de la página anterior no cuenta.
+  const [heroCta, setHeroCta] = useState({ path: "", inView: false });
+  const heroCtaInView = heroCta.path === pathname && heroCta.inView;
 
   // WhatsApp usa su número dedicado (exclusivo para chat), nunca el principal:
   // ese lo reescribe CallRail swap.js en el DOM y sí recibe llamadas. Por lo
@@ -39,17 +54,78 @@ export function FloatingButtons() {
     );
     observer.observe(hero);
     return () => observer.disconnect();
-  }, []);
+  }, [pathname]);
+
+  useEffect(() => {
+    const el = document.querySelector("[data-hero-cta]");
+    if (!el) return;
+    const observer = new IntersectionObserver(([entry]) =>
+      setHeroCta({ path: pathname, inView: entry.isIntersecting }),
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [pathname]);
+
+  const barVisible = scrolled && !heroCtaInView;
+  const barAction =
+    "flex h-12 items-center justify-center gap-1.5 whitespace-nowrap rounded-full font-heading text-sm font-semibold transition-colors max-[359px]:gap-1 max-[359px]:text-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-primary focus-visible:ring-offset-2";
 
   return (
     <>
-      {/* Volver arriba — lado izquierdo (aparece al hacer scroll) */}
+      {/* Reserva el alto de la barra para que no tape el final del footer */}
+      <div
+        aria-hidden="true"
+        className="h-[calc(4rem+env(safe-area-inset-bottom))] bg-blue-deep md:hidden"
+      />
+
+      {/* Móvil: barra fija de contacto */}
+      <nav
+        aria-label={t("quickActions")}
+        inert={!barVisible}
+        className={cn(
+          "fixed inset-x-0 bottom-0 z-40 border-t border-blue-light bg-white px-3 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] shadow-[0_-10px_24px_-14px] shadow-blue-deep/40 transition-transform duration-300 ease-out motion-reduce:transition-none md:hidden",
+          barVisible ? "translate-y-0" : "translate-y-full",
+        )}
+      >
+        <div className="grid grid-cols-3 gap-2">
+          <a
+            href={`tel:${CONTACT_INFO.phone}`}
+            className={cn(barAction, "bg-red-accent text-white active:bg-red-dark")}
+          >
+            <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
+            {t("call")}
+          </a>
+          <a
+            href={whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={cn(
+              barAction,
+              "bg-whatsapp text-whatsapp-foreground active:bg-whatsapp-dark",
+            )}
+          >
+            <WhatsappLogoIcon className="h-4 w-4 shrink-0" weight="fill" aria-hidden="true" />
+            {t("whatsapp")}
+          </a>
+          <a
+            href={CONTACT_INFO.googleMapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={cn(barAction, "bg-blue-dark text-white active:bg-blue-deep")}
+          >
+            <Navigation className="h-4 w-4 shrink-0" aria-hidden="true" />
+            {t("directions")}
+          </a>
+        </div>
+      </nav>
+
+      {/* Volver arriba — lado izquierdo, solo md+: en móvil tapaba el texto */}
       <button
         type="button"
         onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
         aria-label={t("backToTop")}
         className={cn(
-          "fixed bottom-5 left-4 z-40 flex h-11 w-11 items-center justify-center rounded-full border border-blue-light bg-white text-blue-dark shadow-md transition-all duration-300 hover:bg-sky-bg sm:bottom-6 sm:left-6",
+          "fixed bottom-5 left-4 z-40 hidden h-11 w-11 items-center justify-center rounded-full border border-blue-light bg-white text-blue-dark shadow-md transition-all duration-300 hover:bg-sky-bg sm:bottom-6 sm:left-6 md:flex",
           scrolled
             ? "translate-y-0 opacity-100"
             : "pointer-events-none translate-y-3 opacity-0",
@@ -58,10 +134,10 @@ export function FloatingButtons() {
         <ArrowUp className="h-5 w-5" />
       </button>
 
-      {/* Acciones — lado derecho, visibles a partir de la sección tras el hero */}
+      {/* Acciones — lado derecho, solo md+, visibles a partir de la sección tras el hero */}
       <div
         className={cn(
-          "pointer-events-none fixed bottom-5 right-4 z-40 flex flex-col items-end gap-3 transition-all duration-300 sm:bottom-6 sm:right-6",
+          "pointer-events-none fixed bottom-5 right-4 z-40 hidden flex-col items-end gap-3 transition-all duration-300 sm:bottom-6 sm:right-6 md:flex",
           pastHero ? "visible opacity-100" : "invisible translate-y-3 opacity-0",
         )}
       >

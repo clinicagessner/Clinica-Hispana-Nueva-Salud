@@ -143,7 +143,7 @@ export async function Hero() {
           </p>
 
           {/* CTAs píldora */}
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <div data-hero-cta className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
               href={`tel:${CONTACT_INFO.phone}`}
               className="group inline-flex h-14 items-center justify-center gap-2.5 rounded-full bg-red-accent px-7 font-heading text-base font-semibold text-white shadow-lg shadow-red-accent/40 transition-all duration-200 hover:bg-red-dark hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
@@ -182,7 +182,7 @@ export async function Hero() {
             {t("contactPrompt")}{" "}
             <a
               href="#contacto"
-              className="group inline-flex items-center gap-1 font-semibold text-teal-light underline decoration-teal-light/60 underline-offset-4 transition-colors hover:text-white hover:decoration-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="group inline-flex min-h-11 items-center gap-1 font-semibold text-teal-light underline decoration-teal-light/60 underline-offset-4 transition-colors hover:text-white hover:decoration-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
               {t("contactLink")}
               <ArrowRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5" />

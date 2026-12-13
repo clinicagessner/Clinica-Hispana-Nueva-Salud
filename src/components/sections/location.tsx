@@ -65,7 +65,7 @@ export function Location() {
               <InfoRow icon={<Phone className="h-5 w-5" />} label={t("phoneLabel")}>
                 <a
                   href={`tel:${CONTACT_INFO.phone}`}
-                  className="hover:text-blue-dark"
+                  className="inline-flex min-h-11 items-center hover:text-blue-dark"
                 >
                   {CONTACT_INFO.phoneFormatted}
                 </a>
@@ -74,7 +74,7 @@ export function Location() {
               <InfoRow icon={<Mail className="h-5 w-5" />} label={t("emailLabel")}>
                 <a
                   href={`mailto:${CONTACT_INFO.email}`}
-                  className="break-all hover:text-blue-dark"
+                  className="inline-flex min-h-11 items-center break-all hover:text-blue-dark"
                 >
                   {CONTACT_INFO.email}
                 </a>
@@ -83,7 +83,7 @@ export function Location() {
               <div className="mt-auto flex flex-col gap-3 pt-2 sm:flex-row">
                 <a
                   href={`tel:${CONTACT_INFO.phone}`}
-                  className={cn(ctaButton({ size: "md" }), "flex-1")}
+                  className={cn(ctaButton({ size: "md" }), "sm:flex-1")}
                 >
                   <Phone className="h-4 w-4" />
                   {t("callCta")}
@@ -94,7 +94,7 @@ export function Location() {
                   rel="noopener noreferrer"
                   className={cn(
                     ctaButton({ variant: "outline", size: "md" }),
-                    "flex-1",
+                    "sm:flex-1",
                   )}
                 >
                   <Navigation className="h-4 w-4" />

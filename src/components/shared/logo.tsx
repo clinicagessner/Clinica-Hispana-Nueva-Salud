@@ -30,7 +30,7 @@ export function Logo({
       <span className="flex flex-col leading-none">
         <span
           className={cn(
-            "font-heading text-[0.6rem] font-semibold uppercase tracking-[0.24em]",
+            "font-heading text-[0.6875rem] font-semibold uppercase tracking-[0.16em]",
             isLight ? "text-sky-alt" : "text-red-accent",
           )}
         >
@@ -46,7 +46,7 @@ export function Logo({
         </span>
         <span
           className={cn(
-            "font-heading text-[0.6rem] font-medium uppercase tracking-[0.2em]",
+            "font-heading text-[0.6875rem] font-medium uppercase tracking-[0.16em]",
             isLight ? "text-sky-alt/80" : "text-teal-deep",
           )}
         >

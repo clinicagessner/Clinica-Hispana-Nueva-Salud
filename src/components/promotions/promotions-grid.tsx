@@ -85,7 +85,7 @@ export function PromotionsGrid({
               <button
                 type="button"
                 onClick={() => setActive(promo)}
-                className="mt-4 inline-flex items-center gap-1.5 self-start font-heading text-sm font-semibold text-blue-dark transition-colors hover:text-blue-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-primary focus-visible:ring-offset-2"
+                className="mt-2 inline-flex min-h-11 items-center gap-1.5 self-start font-heading text-sm font-semibold text-blue-dark transition-colors hover:text-blue-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-primary focus-visible:ring-offset-2"
               >
                 {viewDetailLabel}
                 <ArrowRight className="h-4 w-4" />

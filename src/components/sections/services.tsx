@@ -91,7 +91,7 @@ export function Services() {
                 <li key={service.slug}>
                   <Link
                     href={`/services/${service.slug}`}
-                    className="inline-block rounded-full border border-blue-light bg-white px-4 py-1.5 text-sm font-medium text-slate-dark transition-colors hover:border-teal hover:text-teal-deep"
+                    className="inline-flex min-h-11 items-center rounded-full border border-blue-light bg-white px-4 py-1.5 text-sm font-medium text-slate-dark transition-colors hover:border-teal hover:text-teal-deep"
                   >
                     {service.title}
                   </Link>

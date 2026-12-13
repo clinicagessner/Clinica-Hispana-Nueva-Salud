@@ -75,7 +75,7 @@ function FilterButton({
       onClick={onClick}
       aria-pressed={active}
       className={cn(
-        "rounded-full border px-4 py-2 text-sm font-semibold transition-colors",
+        "min-h-11 rounded-full border px-4 py-2 text-sm font-semibold transition-colors",
         active
           ? "border-blue-dark bg-blue-dark text-white"
           : "border-blue-light bg-white text-slate-primary hover:border-blue-primary/40 hover:text-blue-dark",

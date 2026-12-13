@@ -137,6 +137,7 @@
   "Floating": {
     "call": "Llamar",
     "directions": "Cómo llegar",
+    "quickActions": "Contacto rápido",
     "backToTop": "Volver arriba",
     "whatsapp": "WhatsApp"
   },

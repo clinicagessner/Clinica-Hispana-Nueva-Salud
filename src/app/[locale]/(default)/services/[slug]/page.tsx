@@ -173,7 +173,7 @@ export default async function ServiceDetailPage({
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Link
             href="/services"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-sky-bg/70 hover:text-white"
+            className="inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-sky-bg/70 hover:text-white"
           >
             <ArrowLeft className="h-4 w-4" />
             {t("backToServices")}
@@ -193,7 +193,7 @@ export default async function ServiceDetailPage({
               <p className="mt-4 max-w-2xl text-lg leading-relaxed text-sky-bg/80">
                 {l.shortDescription}
               </p>
-              <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <div data-hero-cta className="mt-6 flex flex-col gap-3 sm:flex-row">
                 <a
                   href={`tel:${CONTACT_INFO.phone}`}
                   className={cn(ctaButton({ variant: "gold", size: "lg" }))}

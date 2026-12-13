@@ -167,7 +167,10 @@ export default async function WalkInPage({
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-sky-bg/85">
               {c.subtitle}
             </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <div
+              data-hero-cta
+              className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row"
+            >
               <a
                 href={`tel:${CONTACT_INFO.phone}`}
                 className={cn(ctaButton({ variant: "gold", size: "lg" }))}

@@ -81,7 +81,7 @@ export function Header() {
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger
               aria-label={t("openMenu")}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-blue-light text-blue-dark lg:hidden"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-blue-light text-blue-dark lg:hidden"
             >
               <Menu className="h-5 w-5" />
             </SheetTrigger>
