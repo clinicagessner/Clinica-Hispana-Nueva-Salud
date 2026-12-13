@@ -65,6 +65,12 @@ export async function Hero() {
             "linear-gradient(to top, var(--color-blue-deep) 0%, color-mix(in oklab, var(--color-blue-deep) 82%, transparent) 30%, color-mix(in oklab, var(--color-blue-deep) 45%, transparent) 55%, transparent 80%)",
         }}
       />
+      {/* Móvil: el titular sube hasta el cielo claro de la foto; este velo lo
+          oscurece detrás del texto sin tapar la fachada */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 -z-10 bg-linear-to-b from-blue-deep/35 via-blue-deep/45 via-40% to-transparent to-75% sm:hidden"
+      />
       {/* Scrim lateral en desktop: ancla el bloque de texto (alineado a la izq.)
           sin tapar el letrero ni la palmera del lado derecho */}
       <div
@@ -108,7 +114,9 @@ export async function Hero() {
           <h1 className="mt-5 font-heading text-[2.7rem] font-extrabold leading-[1.04] tracking-tight text-white [text-shadow:0_2px_18px_rgba(7,22,40,0.6)] sm:text-7xl">
             <span className="block">{t("titleLead")}</span>
             <span className="relative mt-1 inline-block">
-              <span className="bg-linear-to-r from-teal-light via-white to-teal-light bg-clip-text text-transparent">
+              {/* Sin text-shadow: con texto transparente la sombra se pinta
+                  encima del degradado y lo apaga. El drop-shadow va por detrás. */}
+              <span className="bg-linear-to-r from-teal-light via-white to-teal-light bg-clip-text text-transparent [text-shadow:none] [filter:drop-shadow(0_2px_8px_rgba(7,22,40,0.6))]">
                 {t("titleHighlight")}
               </span>
               <svg
