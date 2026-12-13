@@ -13,10 +13,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 116 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 12/12/2026
+## Tanda 116 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
 
-- [ ] https://www.hispananuevasalud.com/blog/despues-de-retirar-implante-anticonceptivo  — cambiada 2026-12-11
-- [ ] https://www.hispananuevasalud.com/en/blog/despues-de-retirar-implante-anticonceptivo  — cambiada 2026-12-11
+- [x] https://www.hispananuevasalud.com/blog/despues-de-retirar-implante-anticonceptivo  — cambiada 2026-12-11
+- [x] https://www.hispananuevasalud.com/en/blog/despues-de-retirar-implante-anticonceptivo  — cambiada 2026-12-11
 
 ## Tanda 117
 
