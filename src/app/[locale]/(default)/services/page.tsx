@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Reveal } from "@/components/animations/reveal";
 import { ServicesFilter } from "@/components/services/services-filter";
 import { FaqSection } from "@/components/sections/faq-section";
 import {
@@ -79,7 +78,9 @@ export default async function ServicesPage({
           className="pointer-events-none absolute -right-20 -top-20 h-80 w-80 rounded-full bg-radial from-blue-soft/15 to-transparent to-70%"
         />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal>
+          {/* Sin <Reveal>: el H1 es el LCP y la animación lo dejaba invisible
+              hasta hidratar (LCP 5,3 s en móvil). */}
+          <div>
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-teal-deep">
               Clínica Hispana Nueva Salud
             </p>
@@ -90,7 +91,7 @@ export default async function ServicesPage({
               {t("subtitle")}
             </p>
             <div className="mt-5 h-0.5 w-24 rounded-full bg-gradient-to-r from-blue-primary to-teal" />
-          </Reveal>
+          </div>
         </div>
       </section>
 

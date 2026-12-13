@@ -10,9 +10,12 @@ import type { ServiceCardData } from "@/types";
 export function ServiceCard({
   service,
   className,
+  eager = false,
 }: {
   service: ServiceCardData;
   className?: string;
+  /** Solo para la tarjeta que se ve sin bajar: carga su foto cuanto antes. */
+  eager?: boolean;
 }) {
   const t = useTranslations("Common");
 
@@ -30,6 +33,8 @@ export function ServiceCard({
           src={thumb(service.image)}
           alt={service.title}
           fill
+          loading={eager ? "eager" : "lazy"}
+          fetchPriority={eager ? "high" : undefined}
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />

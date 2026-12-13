@@ -49,11 +49,19 @@ export function ServicesFilter({
         <p className="mt-10 text-center text-slate-muted">{t("resultsEmpty")}</p>
       ) : (
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((service, i) => (
-            <Reveal key={service.slug} delay={(i % 3) * 70}>
-              <ServiceCard service={service} className="h-full" />
-            </Reveal>
-          ))}
+          {/* La primera asoma sin bajar en móvil: sin animación y con la foto
+              ya pedida, para que no retrase el LCP. */}
+          {filtered.map((service, i) =>
+            i === 0 ? (
+              <div key={service.slug}>
+                <ServiceCard service={service} className="h-full" eager />
+              </div>
+            ) : (
+              <Reveal key={service.slug} delay={(i % 3) * 70}>
+                <ServiceCard service={service} className="h-full" />
+              </Reveal>
+            ),
+          )}
         </div>
       )}
     </div>
