@@ -13,17 +13,17 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 117  📨 ENVIADA 14/12/2026
+## Tanda 117  📨 ENVIADA 14/12/2026  ✅ PEDIDA 14/12/2026
 
-- [ ] https://www.hispananuevasalud.com/walk-in  — cambiada 2026-12-13 · rastreada 2026-11-18 · indexada · 1454 impr.
-- [ ] https://www.hispananuevasalud.com/services  — cambiada 2026-12-13 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 372 impr.
-- [ ] https://www.hispananuevasalud.com/promociones  — cambiada 2026-12-13 · rastreada 2026-12-11 · indexada · pedida 2026-12-11 · 196 impr.
-- [ ] https://www.hispananuevasalud.com/blog  — cambiada 2026-12-13 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 14 impr.
-- [ ] https://www.hispananuevasalud.com/en  — cambiada 2026-12-13 · rastreada 2026-12-11 · indexada · pedida 2026-12-11 · 12407 impr.
-- [ ] https://www.hispananuevasalud.com/en/walk-in  — cambiada 2026-12-13 · rastreada 2026-12-01 · indexada · 56 impr.
-- [ ] https://www.hispananuevasalud.com/en/services  — cambiada 2026-12-13 · rastreada 2026-11-19 · indexada · pedida 2026-12-03 · 45 impr.
-- [ ] https://www.hispananuevasalud.com/en/promociones  — cambiada 2026-12-13 · rastreada 2026-12-11 · indexada · pedida 2026-12-11 · 20 impr.
-- [ ] https://www.hispananuevasalud.com/en/blog  — cambiada 2026-12-13 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 13 impr.
+- [x] https://www.hispananuevasalud.com/walk-in  — cambiada 2026-12-13 · rastreada 2026-11-18 · indexada · 1454 impr.
+- [x] https://www.hispananuevasalud.com/services  — cambiada 2026-12-13 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 372 impr.
+- [x] https://www.hispananuevasalud.com/promociones  — cambiada 2026-12-13 · rastreada 2026-12-11 · indexada · pedida 2026-12-11 · 196 impr.
+- [x] https://www.hispananuevasalud.com/blog  — cambiada 2026-12-13 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 14 impr.
+- [x] https://www.hispananuevasalud.com/en  — cambiada 2026-12-13 · rastreada 2026-12-11 · indexada · pedida 2026-12-11 · 12407 impr.
+- [x] https://www.hispananuevasalud.com/en/walk-in  — cambiada 2026-12-13 · rastreada 2026-12-01 · indexada · 56 impr.
+- [x] https://www.hispananuevasalud.com/en/services  — cambiada 2026-12-13 · rastreada 2026-11-19 · indexada · pedida 2026-12-03 · 45 impr.
+- [x] https://www.hispananuevasalud.com/en/promociones  — cambiada 2026-12-13 · rastreada 2026-12-11 · indexada · pedida 2026-12-11 · 20 impr.
+- [x] https://www.hispananuevasalud.com/en/blog  — cambiada 2026-12-13 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 13 impr.
 
 ## Tanda 121
 
