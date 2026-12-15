@@ -54,7 +54,7 @@ export function ServiceCard({
           <h3 className="mt-1.5 font-heading text-lg font-bold leading-snug">
             {service.title}
           </h3>
-          <p className="mt-2 text-sm sm:line-clamp-2 leading-relaxed text-sky-bg/85">
+          <p className="mt-2 text-sm leading-relaxed text-sky-bg/85">
             {service.shortDescription}
           </p>
           <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-teal-light">
