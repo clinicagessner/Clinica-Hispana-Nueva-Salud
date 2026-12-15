@@ -31,7 +31,11 @@ export function ServicesFilter({
         aria-label={t("filtersLabel")}
         className="flex flex-wrap gap-2.5"
       >
-        <FilterButton active={active === "all"} onClick={() => setActive("all")}>
+        <FilterButton
+          active={active === "all"}
+          onClick={() => setActive("all")}
+          count={services.length}
+        >
           {t("filterAll")}
         </FilterButton>
         {categories.map((c) => (
@@ -39,6 +43,7 @@ export function ServicesFilter({
             key={c.value}
             active={active === c.value}
             onClick={() => setActive(c.value)}
+            count={services.filter((s) => s.category === c.value).length}
           >
             {c.label}
           </FilterButton>
@@ -71,10 +76,13 @@ export function ServicesFilter({
 function FilterButton({
   active,
   onClick,
+  count,
   children,
 }: {
   active: boolean;
   onClick: () => void;
+  /** Cuántos servicios muestra el filtro: se sabe antes de pulsar. */
+  count: number;
   children: React.ReactNode;
 }) {
   return (
@@ -90,6 +98,14 @@ function FilterButton({
       )}
     >
       {children}
+      <span
+        className={cn(
+          "ml-1.5 text-xs font-medium tabular-nums",
+          active ? "text-white/80" : "text-slate-muted",
+        )}
+      >
+        {count}
+      </span>
     </button>
   );
 }
