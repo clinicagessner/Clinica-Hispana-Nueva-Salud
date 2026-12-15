@@ -69,7 +69,9 @@ export default async function BlogIndexPage({
           className="pointer-events-none absolute -left-24 -top-16 h-80 w-80 rounded-full bg-radial from-blue-soft/15 to-transparent to-70%"
         />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal>
+          {/* Sin <Reveal>: es lo primero que se ve y la animación lo dejaba
+              invisible hasta hidratar, retrasando el LCP. */}
+          <div>
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-teal-deep">
               Clínica Hispana Nueva Salud
             </p>
@@ -80,7 +82,7 @@ export default async function BlogIndexPage({
               {t("subtitle")}
             </p>
             <div className="mt-5 h-0.5 w-24 rounded-full bg-gradient-to-r from-blue-primary to-teal" />
-          </Reveal>
+          </div>
         </div>
       </section>
 
@@ -95,11 +97,18 @@ export default async function BlogIndexPage({
             <p className="text-center text-slate-muted">{t("empty")}</p>
           ) : (
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {posts.map((post, i) => (
-                <Reveal key={post.slug} delay={(i % 3) * 70}>
-                  <BlogCard post={post} className="h-full" />
-                </Reveal>
-              ))}
+              {/* La primera tarjeta se ve sin bajar: sin animación */}
+              {posts.map((post, i) =>
+                i === 0 ? (
+                  <div key={post.slug}>
+                    <BlogCard post={post} className="h-full" eager />
+                  </div>
+                ) : (
+                  <Reveal key={post.slug} delay={(i % 3) * 70}>
+                    <BlogCard post={post} className="h-full" />
+                  </Reveal>
+                ),
+              )}
             </div>
           )}
         </div>

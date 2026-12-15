@@ -99,7 +99,9 @@ export default async function PromotionsPage({
             {t("backToHome")}
           </Link>
 
-          <Reveal className="mt-2 max-w-2xl sm:mt-8">
+          {/* Sin <Reveal>: es lo primero que se ve y la animación lo dejaba
+              invisible hasta hidratar, retrasando el LCP. */}
+          <div className="mt-2 max-w-2xl sm:mt-8">
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-accent">
               {t("eyebrow")}
             </p>
@@ -115,7 +117,7 @@ export default async function PromotionsPage({
                 {tc("ratingSummary", { count: place.totalReviews })}
               </span>
             </div>
-          </Reveal>
+          </div>
         </div>
       </section>
 

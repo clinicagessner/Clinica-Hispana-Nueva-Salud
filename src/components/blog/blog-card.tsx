@@ -10,9 +10,12 @@ import type { BlogPost, Locale } from "@/types";
 export function BlogCard({
   post,
   className,
+  eager = false,
 }: {
   post: BlogPost;
   className?: string;
+  /** Solo para la tarjeta que se ve sin bajar: carga su portada cuanto antes. */
+  eager?: boolean;
 }) {
   const locale = useLocale() as Locale;
 
@@ -32,6 +35,8 @@ export function BlogCard({
               src={thumb(post.cover)}
               alt={post.coverAlt || post.title}
               fill
+              loading={eager ? "eager" : "lazy"}
+              fetchPriority={eager ? "high" : undefined}
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               className="object-cover transition-transform duration-500 group-hover:scale-105"
             />

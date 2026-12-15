@@ -47,7 +47,7 @@ export function PromotionsGrid({
   return (
     <>
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {items.map((promo) => (
+        {items.map((promo, i) => (
           <article
             key={promo.slug}
             id={promo.slug}
@@ -62,6 +62,8 @@ export function PromotionsGrid({
                 src={thumb(promo.image)}
                 alt={promo.alt}
                 fill
+                loading={i === 0 ? "eager" : "lazy"}
+                fetchPriority={i === 0 ? "high" : undefined}
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                 className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
               />

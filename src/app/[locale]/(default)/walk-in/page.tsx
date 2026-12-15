@@ -157,7 +157,9 @@ export default async function WalkInPage({
           className="pointer-events-none absolute -right-20 -top-16 h-96 w-96 rounded-full bg-radial from-teal/15 to-transparent to-70%"
         />
         <div className="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-          <Reveal>
+          {/* Sin <Reveal>: es lo primero que se ve y la animación lo dejaba
+              invisible hasta hidratar, retrasando el LCP. */}
+          <div>
             <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-teal-light">
               {c.eyebrow}
             </span>
@@ -188,7 +190,7 @@ export default async function WalkInPage({
                 {c.directions}
               </a>
             </div>
-          </Reveal>
+          </div>
         </div>
       </section>
 
