@@ -49,11 +49,12 @@ export default async function HomePage({
       <JsonLdMedicalClinic locale={locale as Locale} />
       <Hero />
       <Promotions />
+      {/* Reseñas justo tras las promociones: en móvil quedaban a ~9.100 px. */}
+      <Testimonials />
       <Services />
       <AboutClinic />
       <Gynecology />
       <MensHealth />
-      <Testimonials />
       <BlogPreview />
       <Faq />
       <Location />

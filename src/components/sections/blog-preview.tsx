@@ -16,7 +16,7 @@ export async function BlogPreview() {
   if (posts.length === 0) return null;
 
   return (
-    <section className="bg-gradient-to-b from-cloud to-sky-bg py-20 lg:py-28">
+    <section className="bg-sky-bg py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-8">
