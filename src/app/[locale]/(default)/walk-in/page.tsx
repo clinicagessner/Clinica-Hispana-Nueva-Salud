@@ -178,7 +178,11 @@ export default async function WalkInPage({
                 className={cn(ctaButton({ variant: "gold", size: "lg" }))}
               >
                 <Phone className="h-5 w-5" />
-                {c.call}
+                {/* En escritorio no se puede tocar para llamar: se ve el número. */}
+                <span className="sm:hidden">{c.call}</span>
+                <span className="hidden sm:inline">
+                  {c.call} · {CONTACT_INFO.phoneDisplay}
+                </span>
               </a>
               <a
                 href={CONTACT_INFO.googleMapsUrl}
