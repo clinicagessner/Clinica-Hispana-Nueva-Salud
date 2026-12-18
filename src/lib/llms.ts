@@ -6,10 +6,27 @@ import { getLocalizedPromotions } from "@/lib/promotions";
 import { getAllServices } from "@/lib/services";
 import { SERVICE_FAQS } from "@/lib/service-faqs";
 import { getLocalizedService } from "@/lib/utils";
+import { I693_AVISO, I693_PAUSADO, I693_POST_SLUGS, I693_SERVICE_SLUGS } from "@/lib/pausas";
 
 const BASE = SITE_CONFIG.baseUrl;
 const url = (path: string, en = false) =>
   `${BASE}${en ? "/en" : ""}${path === "/" ? "" : path}`;
+
+// Coletilla del I-693 pausado: los asistentes de IA citan llms.txt tal cual.
+function pausa(en = false): string {
+  if (!I693_PAUSADO) return "";
+  return en
+    ? " (Temporarily paused until further notice.)"
+    : " (Temporalmente pausado hasta nuevo aviso.)";
+}
+const pausaServicio = (slug: string, en = false) =>
+  I693_SERVICE_SLUGS.includes(slug) ? pausa(en) : "";
+const pausaPost = (slug: string, en = false) =>
+  I693_POST_SLUGS.includes(slug) ? pausa(en) : "";
+function pausaTexto(text: string): string {
+  if (!I693_PAUSADO || !/I-693/.test(text) || /paus/i.test(text)) return text;
+  return `${text} (Solo el examen de inmigración I-693 está temporalmente pausado hasta nuevo aviso; los demás servicios siguen con normalidad.)`;
+}
 
 // Nunca incluir el WhatsApp aquí: es un número solo para chat y no forma
 // parte del NAP (nombre, dirección, teléfono) que debe ser idéntico en todas
@@ -21,6 +38,14 @@ async function header(full: boolean): Promise<string> {
     "",
     `> ${SITE_CONFIG.name} es una clínica médica de atención primaria en el sureste de Houston, Texas. Atiende sin cita previa, de lunes a domingo de 9:00 AM a 9:00 PM, a pacientes con o sin seguro médico, con precios accesibles por servicio. Todo el personal atiende en español y también en inglés.`,
     "",
+    ...(I693_PAUSADO
+      ? [
+          `Aviso: ${I693_AVISO.es.text} Los demás servicios siguen con normalidad.`,
+          "",
+          `Notice: ${I693_AVISO.en.text} All other services continue as usual.`,
+          "",
+        ]
+      : []),
     "## Datos de contacto",
     "",
     `- Nombre: ${SITE_CONFIG.name}`,
@@ -60,7 +85,7 @@ export async function buildLlmsIndex(): Promise<string> {
     "## Servicios",
     "",
     ...services.map(
-      (s) => `- [${s.title}](${url(`/services/${s.slug}`)}): ${s.shortDescription}`,
+      (s) => `- [${s.title}](${url(`/services/${s.slug}`)}): ${s.shortDescription}${pausaServicio(s.slug)}`,
     ),
     "",
     "## Promociones vigentes",
@@ -81,7 +106,7 @@ export async function buildLlmsIndex(): Promise<string> {
     "## Blog",
     "",
     ...posts.map(
-      (p) => `- [${p.title}](${url(`/blog/${p.slug}`)}): ${p.description}`,
+      (p) => `- [${p.title}](${url(`/blog/${p.slug}`)}): ${p.description}${pausaPost(p.slug)}`,
     ),
     "",
     "## English version",
@@ -90,8 +115,12 @@ export async function buildLlmsIndex(): Promise<string> {
     `- [All services](${url("/services", true)})`,
     `- [Promotions](${url("/promociones", true)})`,
     `- [Walk-in care](${url("/walk-in", true)})`,
-    ...servicesEn.map((s) => `- [${s.title}](${url(`/services/${s.slug}`, true)})`),
-    ...postsEn.map((p) => `- [${p.title}](${url(`/blog/${p.slug}`, true)})`),
+    ...servicesEn.map(
+      (s) => `- [${s.title}](${url(`/services/${s.slug}`, true)})${pausaServicio(s.slug, true)}`,
+    ),
+    ...postsEn.map(
+      (p) => `- [${p.title}](${url(`/blog/${p.slug}`, true)})${pausaPost(p.slug, true)}`,
+    ),
     "",
     `- [Versión completa](${url("/llms-full.txt")})`,
     "",
@@ -109,20 +138,22 @@ export async function buildLlmsFull(): Promise<string> {
     await header(true),
     "## Preguntas frecuentes generales",
     "",
-    ...HOME_FAQS.map((f) => `**${f.question}** ${f.answer}`),
+    ...HOME_FAQS.map((f) => `**${f.question}** ${pausaTexto(f.answer)}`),
     "",
     "## Servicios",
     "",
   ];
 
   for (const s of services) {
-    lines.push(`### ${s.title}`, "", `URL: ${url(`/services/${s.slug}`)}`, "", s.description, "");
+    lines.push(`### ${s.title}`, "", `URL: ${url(`/services/${s.slug}`)}`, "");
+    if (pausaServicio(s.slug)) lines.push(`Aviso:${pausaServicio(s.slug)}`, "");
+    lines.push(pausaTexto(s.description), "");
     if (s.features.length) {
       lines.push(...s.features.map((f) => `- ${f}`), "");
     }
     const faqs = SERVICE_FAQS[s.slug] ?? [];
     if (faqs.length) {
-      lines.push(...faqs.map((f) => `**${f.question}** ${f.answer}`), "");
+      lines.push(...faqs.map((f) => `**${f.question}** ${pausaTexto(f.answer)}`), "");
     }
   }
 
@@ -143,7 +174,7 @@ export async function buildLlmsFull(): Promise<string> {
   lines.push("## Blog", "");
   for (const p of posts) {
     lines.push(
-      `- [${p.title}](${url(`/blog/${p.slug}`)}): ${p.description} (publicado ${p.date}${p.updated ? `, actualizado ${p.updated}` : ""})`,
+      `- [${p.title}](${url(`/blog/${p.slug}`)}): ${p.description}${pausaPost(p.slug)} (publicado ${p.date}${p.updated ? `, actualizado ${p.updated}` : ""})`,
     );
   }
   lines.push("");
