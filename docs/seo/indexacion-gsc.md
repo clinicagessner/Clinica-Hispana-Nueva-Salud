@@ -13,12 +13,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-01).
 <!-- /tandas:auto -->
 
-## Tanda 123  📨 ENVIADA 20/12/2026
+## Tanda 123  📨 ENVIADA 20/12/2026  ✅ PEDIDA 20/12/2026
 
-- [ ] https://www.hispananuevasalud.com  — cambiada 2026-12-20 · rastreada 2026-12-18 · indexada · pedida 2026-12-11 · 10513 impr.
-- [ ] https://www.hispananuevasalud.com/walk-in  — cambiada 2026-12-20 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 499 impr.
-- [ ] https://www.hispananuevasalud.com/en  — cambiada 2026-12-20 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 5741 impr.
-- [ ] https://www.hispananuevasalud.com/en/walk-in  — cambiada 2026-12-20 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 12 impr.
+- [x] https://www.hispananuevasalud.com  — cambiada 2026-12-20 · rastreada 2026-12-18 · indexada · pedida 2026-12-11 · 10513 impr.
+- [x] https://www.hispananuevasalud.com/walk-in  — cambiada 2026-12-20 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 499 impr.
+- [x] https://www.hispananuevasalud.com/en  — cambiada 2026-12-20 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 5741 impr.
+- [x] https://www.hispananuevasalud.com/en/walk-in  — cambiada 2026-12-20 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 12 impr.
 
 ## Tanda 127
 
