@@ -12,6 +12,13 @@ Propiedad: `https://www.hispananuevasalud.com/` (prefijo de URL), cuenta **clini
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
+## Tanda 128 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+
+- [ ] https://www.hispananuevasalud.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.hispananuevasalud.com/en/promociones  — cambiada 2026-12-25
+- [ ] https://www.hispananuevasalud.com/  — cambiada 2026-12-25
+- [ ] https://www.hispananuevasalud.com/en  — cambiada 2026-12-25
+
 ## Tanda 124
 
 - [ ] https://www.hispananuevasalud.com/en/services/vacunas  — cambiada 2026-09-25 · rastreada 2026-07-19 · rastreada sin indexar · 44 impr.
