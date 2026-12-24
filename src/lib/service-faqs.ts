@@ -144,9 +144,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
   "ginecologia": [
     {
       question: "¿La consulta de ginecología es gratis?",
-      answer: "Sí, la consulta inicial de ginecología es gratis; los exámenes y el tratamiento se pagan aparte. La consulta ginecológica, el papanicolaou y el ultrasonido se hacen en un mismo lugar, en un espacio cómodo, seguro y confidencial.",
+      answer: "Sí. En Bellfort Ave la primera consulta con ginecología no tiene costo, y solo paga los exámenes o el tratamiento que necesite. Sin salir de la clínica puede hacerse también el papanicolaou y el ultrasonido, en un consultorio privado.",
       questionEn: "Is the gynecology visit free?",
-      answerEn: "Yes, the initial gynecology visit is free; tests and treatment are paid separately. The gynecology visit, the Pap smear and the ultrasound are done in one place, in a comfortable, safe and confidential space.",
+      answerEn: "Yes. On Bellfort Ave your first gynecology visit costs nothing, and you only pay for any tests or treatment you need. Without leaving the clinic you can also have your Pap smear and ultrasound, in a private exam room.",
     },
     {
       question: "¿Necesito cita para el papanicolaou?",
