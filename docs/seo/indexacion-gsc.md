@@ -8,7 +8,7 @@ Propiedad: `https://www.hispananuevasalud.com/` (prefijo de URL), cuenta **clini
 <!-- tandas:auto -->
 **Estado (actualizado 2026-12-24; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 82 de 112 URLs del sitemap indexadas · 30 sin indexar (12 descubierta sin indexar · 10 desconocida · 8 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 12 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 19 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 16 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 19 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
@@ -24,47 +24,64 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispananuevasalud.com/services/ginecologia  — cambiada 2026-12-25
 - [ ] https://www.hispananuevasalud.com/en/services/ginecologia  — cambiada 2026-12-25
 
-## Tanda 124
+## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
+- [ ] https://www.hispananuevasalud.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-24
+- [ ] https://www.hispananuevasalud.com/walk-in  — cambiada 2026-12-24
+- [ ] https://www.hispananuevasalud.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-24
+- [ ] https://www.hispananuevasalud.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
+- [ ] https://www.hispananuevasalud.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-24
+- [ ] https://www.hispananuevasalud.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
+- [ ] https://www.hispananuevasalud.com/services  — cambiada 2026-12-24
+- [ ] https://www.hispananuevasalud.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
+- [ ] https://www.hispananuevasalud.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
+- [ ] https://www.hispananuevasalud.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-24
+
+## Tanda 131
+
+- [ ] https://www.hispananuevasalud.com/blog  — cambiada 2026-12-24 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 13 impr.
+- [ ] https://www.hispananuevasalud.com/en/walk-in  — cambiada 2026-12-24 · rastreada 2026-12-20 · indexada · pedida 2026-12-20 · 101 impr.
+- [ ] https://www.hispananuevasalud.com/en/services  — cambiada 2026-12-24 · rastreada 2026-11-19 · indexada · pedida 2026-12-14 · 46 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/vacunas  — cambiada 2026-09-25 · rastreada 2026-07-19 · rastreada sin indexar · 44 impr.
+- [ ] https://www.hispananuevasalud.com/en/blog  — cambiada 2026-12-24 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 19 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/drenaje-abscesos  — cambiada 2026-09-25 · rastreada 2026-07-19 · rastreada sin indexar · 12 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/curacion-heridas  — cambiada 2026-09-25 · rastreada 2026-07-19 · rastreada sin indexar · 6 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/examen-fisico-escolar  — cambiada 2026-09-25 · rastreada 2026-08-22 · indexada · 4 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/condiciones-cronicas  — cambiada 2026-09-25 · rastreada 2026-07-28 · rastreada sin indexar · 3 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/prueba-strep  — cambiada 2026-09-25 · rastreada 2026-07-28 · rastreada sin indexar · 3 impr.
+
+## Tanda 132
+
 - [ ] https://www.hispananuevasalud.com/en/services/cirugias-menores  — cambiada 2026-09-25 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-25 · desconocida · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/examen-alcohol-drogas  — cambiada 2026-09-25 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/suturas-heridas  — cambiada 2026-09-25 · descubierta sin indexar · 0 impr.
-
-## Tanda 125
-
 - [ ] https://www.hispananuevasalud.com/en/services/tiroides  — cambiada 2026-09-25 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/unas-encarnadas  — cambiada 2026-09-25 · desconocida · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/electrocardiograma  — cambiada 2026-09-25 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-10-06 · 23 impr.
 - [ ] https://www.hispananuevasalud.com/services/anticonceptivos  — cambiada 2026-10-23 · desconocida · pedida 2026-10-25 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/cirugias-menores  — cambiada 2026-09-25 · desconocida · pedida 2026-10-11 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/curacion-heridas  — cambiada 2026-09-25 · desconocida · pedida 2026-10-11 · 0 impr.
+
+## Tanda 133
+
 - [ ] https://www.hispananuevasalud.com/services/enfermedades-respiratorias  — cambiada 2026-10-16 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/enfermedades-transmision-sexual  — cambiada 2026-09-25 · descubierta sin indexar · pedida 2026-10-11 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/examen-fisico-escolar  — cambiada 2026-09-25 · descubierta sin indexar · pedida 2026-10-11 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/infecciones-urinarias  — cambiada 2026-10-16 · desconocida · pedida 2026-11-15 · 0 impr.
-
-## Tanda 126
-
 - [ ] https://www.hispananuevasalud.com/services/salud-hombre  — cambiada 2026-10-29 · desconocida · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/tiroides  — cambiada 2026-09-25 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/vacunas  — cambiada 2026-09-25 · desconocida · pedida 2026-10-13 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/examen-heces  — cambiada 2026-10-29 · rastreada 2026-07-19 · rastreada sin indexar · pedida 2026-10-31 · 2 impr.
 - [ ] https://www.hispananuevasalud.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-09-25 · rastreada 2026-09-30 · rastreada sin indexar · 0 impr.
+
+## Tanda 134
+
 - [ ] https://www.hispananuevasalud.com/en/services/enfermedades-respiratorias  — cambiada 2026-10-16 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/infecciones-urinarias  — cambiada 2026-10-16 · descubierta sin indexar · pedida 2026-10-19 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/salud-hombre  — cambiada 2026-10-29 · descubierta sin indexar · pedida 2026-10-31 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-11-03 · 0 impr.
-
-## Tanda 127
-
 - [ ] https://www.hispananuevasalud.com/en/services/ultrasonido  — cambiada 2026-12-02 · desconocida · pedida 2026-12-03 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
