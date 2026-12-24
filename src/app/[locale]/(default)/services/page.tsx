@@ -17,11 +17,12 @@ import { absoluteUrl, buildAlternates } from "@/lib/seo";
 import { routing } from "@/i18n/routing";
 import type { Locale } from "@/types";
 
+import { metaUnica } from "@/lib/meta-unica";
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-export async function generateMetadata({
+async function metadataBase({
   params,
 }: {
   params: Promise<{ locale: string }>;
@@ -105,4 +106,9 @@ export default async function ServicesPage({
       <FaqSection items={HOME_FAQS} withSchema={false} className="bg-sky-bg" />
     </>
   );
+}
+
+export async function generateMetadata(props: Parameters<typeof metadataBase>[0]) {
+  const { locale } = await props.params;
+  return metaUnica(await metadataBase(props), "pagina", locale, "services");
 }

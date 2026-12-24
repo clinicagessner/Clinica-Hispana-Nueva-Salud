@@ -39,5 +39,24 @@
  },
  "en|blog|salud-hombre-houston-chequeos-preventivos": {
   "t": "Men's health in Houston: preventive checkups that save lives | Nueva Salud Bellfort"
+ },
+ "es|pagina|services": {
+  "t": "Servicios médicos de tu clínica hispana | Nueva Salud Bellfort",
+  "d": "Atención profesional en español, con precios accesibles y sin cita previa. Clínica Hispana Nueva Salud."
+ },
+ "en|pagina|services": {
+  "t": "Medical services at your Hispanic clinic | Nueva Salud Bellfort",
+  "d": "Professional care in Spanish, with affordable pricing and walk-ins welcome. Clínica Hispana Nueva Salud."
+ },
+ "es|pagina|walk-in": {
+  "t": "Clínica Hispana Sin Cita en Houston | Clínica Hispana Nueva Salud"
+ },
+ "es|pagina|blog": {
+  "t": "Blog de salud | Clínica Hispana Nueva Salud",
+  "d": "Guías y consejos de salud en español del equipo de Clínica Hispana Nueva Salud, en Bellfort Ave, Houston."
+ },
+ "en|pagina|blog": {
+  "t": "Health blog | Clínica Hispana Nueva Salud",
+  "d": "Health guides and tips from the Clínica Hispana Nueva Salud team, on Bellfort Ave, Houston."
  }
 }
