@@ -477,16 +477,16 @@ export const SERVICES: Service[] = [
       "chronic disease clinic houston",
     ],
     features: [
-      "Diagnóstico y monitoreo de laboratorio",
       "Control de glucosa, presión y colesterol",
-      "Ajuste de medicamentos",
+      "Diagnóstico y monitoreo de laboratorio",
       "Plan de alimentación y hábitos",
+      "Ajuste de medicamentos",
     ],
     featuresEn: [
-      "Diagnosis and lab monitoring",
       "Glucose, blood pressure and cholesterol control",
-      "Medication adjustment",
+      "Diagnosis and lab monitoring",
       "Nutrition and lifestyle plan",
+      "Medication adjustment",
     ],
     longDescription: `La diabetes, la presión alta y el colesterol elevado tienen algo en común: casi no duelen mientras hacen daño. Por eso el control no se trata de ir cuando te sientes mal, sino de tener tus números en el rango correcto mes a mes. En la clínica llevamos ese seguimiento contigo, sin cita y en español.
 
@@ -571,16 +571,16 @@ You don't need it. We tell you the price of lab work before doing it and look fo
       "thyroid clinic houston",
     ],
     features: [
-      "Pruebas de función tiroidea (TSH, T3, T4)",
       "Diagnóstico de hipo e hipertiroidismo",
-      "Tratamiento y ajuste de medicamentos",
+      "Pruebas de función tiroidea (TSH, T3, T4)",
       "Seguimiento en español",
+      "Tratamiento y ajuste de medicamentos",
     ],
     featuresEn: [
-      "Thyroid function tests (TSH, T3, T4)",
       "Diagnosis of hypo- and hyperthyroidism",
-      "Treatment and medication adjustment",
+      "Thyroid function tests (TSH, T3, T4)",
       "Follow-up in Spanish",
+      "Treatment and medication adjustment",
     ],
     longDescription: `Esa glándula con forma de mariposa, en la parte baja del cuello, marca el ritmo de tu energía, tu peso, tu temperatura y tu estado de ánimo. Cuando funciona de más (hipertiroidismo) o de menos (hipotiroidismo) aparecen síntomas que afectan tu día a día y que muchas veces se confunden con estrés o cansancio. Aquí la revisamos con un análisis de sangre sencillo y, si hace falta, empezamos o ajustamos el tratamiento contigo, en español.
 
@@ -723,16 +723,16 @@ If you're looking for a thyroid test in Houston with no appointment, in Spanish 
       "allergy clinic houston",
     ],
     features: [
-      "Evaluación de síntomas y desencadenantes",
       "Tratamiento de alergias respiratorias y de piel",
-      "Manejo de rinitis y congestión",
+      "Evaluación de síntomas y desencadenantes",
       "Atención en español",
+      "Manejo de rinitis y congestión",
     ],
     featuresEn: [
-      "Evaluation of symptoms and triggers",
       "Treatment of respiratory and skin allergies",
-      "Management of rhinitis and congestion",
+      "Evaluation of symptoms and triggers",
       "Care in Spanish",
+      "Management of rhinitis and congestion",
     ],
     longDescription: `Estornudos en serie al salir de casa, ojos que pican, nariz tapada que no se quita o ronchas que aparecen sin saber por qué. Las alergias no son "solo un resfriado largo": si no se tratan, quitan sueño, concentración y ganas de salir. En la clínica te ayudamos a entender qué las provoca y a controlarlas.
 
@@ -807,16 +807,16 @@ If a food, a medication or an insect sting is followed by swelling of the lips o
       "respiratory illness houston",
     ],
     features: [
-      "Prueba rápida de flu y COVID",
       "Diagnóstico el mismo día",
-      "Tratamiento de gripe, tos y bronquitis",
+      "Prueba rápida de flu y COVID",
       "Atención sin cita en español",
+      "Tratamiento de gripe, tos y bronquitis",
     ],
     featuresEn: [
-      "Rapid flu and COVID testing",
       "Same-day diagnosis",
-      "Treatment of flu, cough and bronchitis",
+      "Rapid flu and COVID testing",
       "Walk-in care in Spanish",
+      "Treatment of flu, cough and bronchitis",
     ],
     longDescription: `Con la fiebre y la tos encima, distinguir entre flu, COVID o una infección de garganta permite tratarte bien desde el principio. En Clínica Hispana Nueva Salud hacemos pruebas rápidas y te damos tratamiento el mismo día: sin cita previa, sin seguro médico y en español.
 
@@ -943,16 +943,16 @@ If you're looking for a flu or COVID test in Houston with no appointment, in Spa
       "kids physical houston",
     ],
     features: [
-      "Examen físico completo",
       "Revisión de signos vitales",
-      "Formularios escolares y deportivos llenados",
+      "Examen físico completo",
       "Atención en español",
+      "Formularios escolares y deportivos llenados",
     ],
     featuresEn: [
-      "Complete physical exam",
       "Vital-signs check",
-      "School and sports forms completed",
+      "Complete physical exam",
       "Care in Spanish",
+      "School and sports forms completed",
     ],
     longDescription: `La escuela, la guardería o el equipo deportivo suelen pedir un chequeo físico antes de aceptar a un niño o adolescente. En Clínica Hispana Nueva Salud lo hacemos de forma rápida y completa, con todos los formularios listos: sin cita previa, sin seguro médico y en español.
 
@@ -1074,18 +1074,18 @@ If you're looking for a school or sports physical in Houston with no appointment
       "vaginal infection treatment houston",
     ],
     features: [
+      "Espacio cómodo, seguro y confidencial",
       "Papanicolaou y chequeo ginecológico",
       "Cultivos y tratamiento de infecciones vaginales",
       "Ultrasonido pélvico e inyección anticonceptiva",
       "Atención privada en español",
-      "Espacio cómodo, seguro y confidencial",
     ],
     featuresEn: [
+      "A comfortable, safe and confidential space",
       "Pap smear and gynecological checkup",
       "Vaginal cultures and infection treatment",
       "Pelvic ultrasound and birth control shot",
       "Private care in Spanish",
-      "A comfortable, safe and confidential space",
     ],
     longDescription: `Hablar de tu salud íntima es más fácil cuando te escuchan con calma y en tu idioma. Clínica Hispana Nueva Salud funciona también como clínica para la mujer en Bellfort: la consulta de ginecología es en español, con la privacidad y el respeto que mereces, sin seguro médico y con precios accesibles. Puedes llegar sin cita previa o, si te queda mejor, llamar y agendar tu cita. La consulta inicial es gratis; los exámenes y el tratamiento se pagan aparte.
 
@@ -1216,16 +1216,16 @@ If you want gynecology care in Houston from people who speak Spanish, we're in t
       "pregnancy testing houston",
     ],
     features: [
-      "Prueba de embarazo confiable",
       "Confirmación médica",
-      "Orientación sobre próximos pasos",
+      "Prueba de embarazo confiable",
       "Atención en español",
+      "Orientación sobre próximos pasos",
     ],
     featuresEn: [
-      "Reliable pregnancy test",
       "Medical confirmation",
-      "Guidance on next steps",
+      "Reliable pregnancy test",
       "Care in Spanish",
+      "Guidance on next steps",
     ],
     longDescription: `Un retraso en el periodo, náuseas, cansancio o senos sensibles son señales que generan dudas y nervios. Una prueba de embarazo confiable te da una respuesta clara en minutos. En Clínica Hispana Nueva Salud realizamos pruebas de orina y de sangre sin cita previa, sin seguro médico y en español, y te orientamos sobre lo que sigue, sin juicios y con total privacidad.
 
@@ -1340,16 +1340,16 @@ If you're looking for where to get a blood pregnancy test in Houston with no app
       "birth control pills houston",
     ],
     features: [
-      "Orientación personalizada",
       "Pastillas e inyección anticonceptiva",
-      "Inicio y seguimiento del método",
+      "Orientación personalizada",
       "Atención en español",
+      "Inicio y seguimiento del método",
     ],
     featuresEn: [
-      "Personalized guidance",
       "Birth control pills and injection",
-      "Method start and follow-up",
+      "Personalized guidance",
       "Care in Spanish",
+      "Method start and follow-up",
     ],
     longDescription: `Tú decides si quieres hijos, cuántos y cuándo. En Clínica Hispana Nueva Salud te damos información clara, en español y sin juicios para que elijas el método anticonceptivo que mejor se adapta a ti: sin cita previa, sin seguro médico y con precios accesibles.
 
@@ -1458,16 +1458,16 @@ If you're looking for confidential, affordable birth control counseling in Houst
       "birth control implant removal houston",
     ],
     features: [
-      "Procedimiento ambulatorio",
       "Anestesia local",
-      "Personal capacitado",
+      "Procedimiento ambulatorio",
       "Cuidado posterior explicado",
+      "Personal capacitado",
     ],
     featuresEn: [
-      "Outpatient procedure",
       "Local anesthesia",
-      "Trained staff",
+      "Outpatient procedure",
       "After-care explained",
+      "Trained staff",
     ],
     longDescription: `El implante subdérmico (Nexplanon, Implanon o Jadelle) es una varilla pequeña que se coloca debajo de la piel del brazo y protege contra el embarazo por 3 a 5 años. Cuando se vence, cuando quieres buscar un embarazo o cuando los efectos secundarios ya no te convencen, hay que retirarlo con un procedimiento sencillo. En Clínica Hispana Nueva Salud lo hacemos sin cita previa, sin seguro médico y en español, en una sola visita.
 
@@ -1591,16 +1591,16 @@ If you're looking for where to get the arm implant removed in Houston with no ap
       "mens checkup houston",
     ],
     features: [
-      "Antígeno prostático (PSA)",
       "Nivel de testosterona",
-      "Chequeo general del hombre",
+      "Antígeno prostático (PSA)",
       "Resultados explicados en español",
+      "Chequeo general del hombre",
     ],
     featuresEn: [
-      "Prostate antigen (PSA)",
       "Testosterone level",
-      "General men's checkup",
+      "Prostate antigen (PSA)",
       "Results explained in Spanish",
+      "General men's checkup",
     ],
     longDescription: `La salud del hombre muchas veces se posterga: "no me duele nada", "no tengo tiempo". En Clínica Hispana Nueva Salud facilitamos los exámenes que ayudan a detectar a tiempo cambios importantes en la próstata y en tus hormonas, con resultados explicados en español: sin cita previa, sin seguro médico y con precios accesibles.
 
@@ -1720,16 +1720,16 @@ If you're looking for a prostate (PSA) or testosterone test in Houston with no a
       "clinical lab houston",
     ],
     features: [
-      "Biometría y química sanguínea",
       "Glucosa, colesterol y triglicéridos",
-      "Pruebas de tiroides, hígado y riñón",
+      "Biometría y química sanguínea",
       "Resultados explicados en español",
+      "Pruebas de tiroides, hígado y riñón",
     ],
     featuresEn: [
-      "CBC and blood chemistry",
       "Glucose, cholesterol and triglycerides",
-      "Thyroid, liver and kidney tests",
+      "CBC and blood chemistry",
       "Results explained in Spanish",
+      "Thyroid, liver and kidney tests",
     ],
     longDescription: `Un análisis de sangre es la forma más rápida y económica de saber cómo está tu salud por dentro. Muchas enfermedades como la diabetes, el colesterol alto, la anemia o los problemas de tiroides no dan síntomas al principio y solo se descubren con un examen de laboratorio. En Clínica Hispana Nueva Salud tomamos tu muestra sin cita previa, sin seguro médico y te explicamos cada resultado en español, sin tecnicismos.
 
@@ -1870,16 +1870,16 @@ If you're looking for blood tests in Houston with no appointment, no insurance a
       "uti doctor houston",
     ],
     features: [
-      "Examen de orina en la clínica",
       "Diagnóstico de infección urinaria",
-      "Tratamiento indicado por el equipo médico",
+      "Examen de orina en la clínica",
       "Atención sin cita en español",
+      "Tratamiento indicado por el equipo médico",
     ],
     featuresEn: [
-      "In-clinic urinalysis",
       "Diagnosis of urinary infection",
-      "Treatment prescribed by the medical team",
+      "In-clinic urinalysis",
       "Walk-in care in Spanish",
+      "Treatment prescribed by the medical team",
     ],
     longDescription: `El ardor al orinar no es algo con lo que debas "aguantar". En Clínica Hispana Nueva Salud te hacemos el examen de orina en la clínica y, si hay infección urinaria, ese mismo día enviamos tu receta a la farmacia que elijas, indicada por el equipo médico: sin cita previa, sin seguro médico y en español.
 
@@ -1992,16 +1992,16 @@ We are a Hispanic clinic near you in Houston, in the Bellfort / Hobby area: we r
       "stool lab houston",
     ],
     features: [
-      "Análisis de heces fecales",
       "Detección de parásitos e infecciones",
-      "Evaluación de síntomas digestivos",
+      "Análisis de heces fecales",
       "Resultados explicados en español",
+      "Evaluación de síntomas digestivos",
     ],
     featuresEn: [
-      "Stool analysis",
       "Detection of parasites and infections",
-      "Digestive symptom evaluation",
+      "Stool analysis",
       "Results explained in Spanish",
+      "Digestive symptom evaluation",
     ],
     longDescription: `Diarrea que no se quita, dolor de estómago que va y viene, gases, cambios en la forma de ir al baño o bajar de peso sin buscarlo. Muchas veces la causa está en el intestino y la forma más directa de encontrarla es un análisis de heces.
 
@@ -2088,16 +2088,16 @@ If you see blood, have tar-black stools, a high fever, dehydration or very sever
       "strep throat doctor houston",
     ],
     features: [
-      "Prueba rápida de estreptococo",
       "Resultado el mismo día",
-      "Tratamiento si es positivo",
+      "Prueba rápida de estreptococo",
       "Atención sin cita en español",
+      "Tratamiento si es positivo",
     ],
     featuresEn: [
-      "Rapid strep test",
       "Same-day result",
-      "Treatment if positive",
+      "Rapid strep test",
       "Walk-in care in Spanish",
+      "Treatment if positive",
     ],
     longDescription: `El dolor de garganta casi siempre lo causa un virus y se quita solo. Pero una parte de los casos, sobre todo en niños, se debe a la bacteria estreptococo del grupo A y sí necesita antibiótico. La prueba rápida de strep ayuda a distinguirlos en la misma visita.
 
@@ -2180,16 +2180,16 @@ We treat the symptoms: fluids, pain relief and rest. Antibiotics don't work agai
       "tb skin test houston",
     ],
     features: [
-      "Prueba cutánea de tuberculosis (PPD)",
       "Lectura del resultado",
-      "Útil para trabajo y escuela",
+      "Prueba cutánea de tuberculosis (PPD)",
       "Atención en español",
+      "Útil para trabajo y escuela",
     ],
     featuresEn: [
-      "Tuberculosis skin test (PPD)",
       "Result reading",
-      "Useful for work and school",
+      "Tuberculosis skin test (PPD)",
       "Care in Spanish",
+      "Useful for work and school",
     ],
     longDescription: `Muchos empleos, escuelas, programas de voluntariado y trámites piden un resultado de tuberculosis vigente. La prueba detecta si en algún momento tuviste contacto con la bacteria, aunque te sientas perfectamente.
 
@@ -2272,16 +2272,16 @@ A cough lasting more than three weeks, coughing up blood, fever, night sweats or
       "sti testing houston",
     ],
     features: [
-      "Pruebas confidenciales y sin juicios",
       "Evaluación de síntomas y riesgo",
-      "Tratamiento disponible",
+      "Pruebas confidenciales y sin juicios",
       "Atención en español",
+      "Tratamiento disponible",
     ],
     featuresEn: [
-      "Confidential, judgment-free testing",
       "Symptom and risk assessment",
-      "Treatment available",
+      "Confidential, judgment-free testing",
       "Care in Spanish",
+      "Treatment available",
     ],
     longDescription: `Cuidar tu salud sexual es un acto de responsabilidad contigo y con tu pareja. En Clínica Hispana Nueva Salud ofrecemos pruebas de enfermedades de transmisión sexual (ETS / STD) de forma confidencial, respetuosa y sin juicios, con tratamiento cuando es necesario: sin cita previa, sin seguro médico y en español.
 
@@ -2398,16 +2398,16 @@ If you're looking for confidential STD testing in Houston, in Spanish and at an 
       "drug screening houston",
     ],
     features: [
-      "Prueba de drogas para empleo",
       "Prueba de alcohol",
-      "Proceso rápido",
+      "Prueba de drogas para empleo",
       "Documentación del resultado",
+      "Proceso rápido",
     ],
     featuresEn: [
-      "Drug test for employment",
       "Alcohol test",
-      "Fast process",
+      "Drug test for employment",
       "Result documentation",
+      "Fast process",
     ],
     longDescription: `Para entrar a muchos trabajos, o para algunos trámites, te piden una prueba de alcohol y drogas. En Clínica Hispana Nueva Salud la realizamos de forma rápida, discreta y en español, y te entregamos la documentación que necesitas: sin cita previa y sin seguro médico.
 
@@ -2522,16 +2522,16 @@ If you're looking for a pre-employment drug test in Houston with no appointment,
       "ecg houston spanish",
     ],
     features: [
-      "Estudio rápido y sin dolor",
       "Evaluación del ritmo cardiaco",
-      "Útil para exámenes médicos",
+      "Estudio rápido y sin dolor",
       "Resultados en español",
+      "Útil para exámenes médicos",
     ],
     featuresEn: [
-      "Fast and painless test",
       "Heart-rhythm evaluation",
-      "Useful for medical exams",
+      "Fast and painless test",
       "Results in Spanish",
+      "Useful for medical exams",
     ],
     longDescription: `Con el electrocardiograma (EKG o ECG) vemos en papel cómo late tu corazón. Es rápido, no duele y da información valiosa sobre el ritmo y el funcionamiento del corazón, por eso es una de las pruebas más pedidas en chequeos y exámenes para trabajo o cirugía.
 
@@ -2618,16 +2618,16 @@ That's a job for 911, not the clinic. Heavy chest pressure along with breathless
       "abdominal ultrasound houston",
     ],
     features: [
-      "Ultrasonido abdominal y pélvico",
       "Ultrasonido de embarazo",
-      "Equipo moderno",
+      "Ultrasonido abdominal y pélvico",
       "Atención en español",
+      "Equipo moderno",
     ],
     featuresEn: [
-      "Abdominal and pelvic ultrasound",
       "Pregnancy ultrasound",
-      "Modern equipment",
+      "Abdominal and pelvic ultrasound",
       "Care in Spanish",
+      "Modern equipment",
     ],
     longDescription: `Con el ultrasonido (ecografía) vemos órganos y tejidos por dentro, sin dolor y sin agujas, para saber con más certeza qué está pasando. En Clínica Hispana Nueva Salud contamos con equipo moderno y personal que te explica todo en español: sin cita previa, sin seguro médico y con precios accesibles.
 
@@ -2741,16 +2741,16 @@ If you're looking for an affordable ultrasound in Houston in Spanish, we're near
       "dot medical exam houston",
     ],
     features: [
-      "Certificado médico DOT",
       "Para licencia CDL",
-      "Proceso rápido",
+      "Certificado médico DOT",
       "Atención en español",
+      "Proceso rápido",
     ],
     featuresEn: [
-      "DOT medical certificate",
       "For CDL license",
-      "Fast process",
+      "DOT medical certificate",
       "Care in Spanish",
+      "Fast process",
     ],
     longDescription: `Si manejas camiones, autobuses o cualquier vehículo comercial, necesitas tener vigente tu examen físico DOT (Department of Transportation). Sin ese certificado no puedes obtener ni renovar tu licencia CDL, y las empresas no pueden ponerte a manejar. En Clínica Hispana Nueva Salud hacemos el examen sin cita previa y en español, para que no pierdas horas de trabajo ni tengas que ir a otra clínica.
 
@@ -2905,16 +2905,16 @@ If you're looking for a DOT physical in Houston with no appointment, in Spanish 
       "uscis authorized doctor houston",
     ],
     features: [
-      "Médico autorizado (civil surgeon)",
       "Formulario I-693 sellado",
-      "Vacunas requeridas disponibles",
+      "Médico autorizado (civil surgeon)",
       "Proceso explicado en español",
+      "Vacunas requeridas disponibles",
     ],
     featuresEn: [
-      "Authorized civil surgeon",
       "Sealed Form I-693",
-      "Required vaccines available",
+      "Authorized civil surgeon",
       "Process explained in Spanish",
+      "Required vaccines available",
     ],
     longDescription: `Si estás ajustando tu estatus para obtener la residencia permanente, USCIS te pedirá el Formulario I-693 con el resultado de tu examen médico. En Clínica Hispana Nueva Salud lo realizamos con médico autorizado por USCIS (*civil surgeon*), con la toma de muestras y las vacunas en la misma clínica y todo explicado en español.
 
@@ -2993,16 +2993,16 @@ For a more detailed walkthrough, read our [I-693 exam guide](/en/blog/guia-exame
       "tdap vaccine houston",
     ],
     features: [
-      "Vacuna contra la influenza (flu)",
       "Toxoide tetánico",
-      "Aplicación por personal médico",
+      "Vacuna contra la influenza (flu)",
       "Atención en español",
+      "Aplicación por personal médico",
     ],
     featuresEn: [
-      "Influenza (flu) vaccine",
       "Tetanus toxoid",
-      "Administered by medical staff",
+      "Influenza (flu) vaccine",
       "Care in Spanish",
+      "Administered by medical staff",
     ],
     longDescription: `Ponerte al día con tus vacunas toma unos minutos y te protege a ti y a quienes viven contigo. En Clínica Hispana Nueva Salud aplicamos la vacuna contra la influenza (flu) y el toxoide tetánico de forma segura y rápida: sin cita previa, sin seguro médico y en español.
 
@@ -3113,16 +3113,16 @@ If you're looking for where to get a flu shot or tetanus booster in Houston with
       "vitamin drip houston",
     ],
     features: [
-      "Suero de vitamina B12",
       "Evaluación antes de aplicarlo",
-      "Aplicación por personal médico",
+      "Suero de vitamina B12",
       "Atención en español",
+      "Aplicación por personal médico",
     ],
     featuresEn: [
-      "Vitamin B12 IV drip",
       "Evaluation before starting",
-      "Administered by medical staff",
+      "Vitamin B12 IV drip",
       "Care in Spanish",
+      "Administered by medical staff",
     ],
     longDescription: `El suero que aplicamos en Clínica Hispana Nueva Salud es de vitamina B12 (terapia intravenosa o IV): la vitamina llega directamente a tu torrente sanguíneo. Lo aplicamos con personal médico, en un ambiente cómodo y seguro: sin cita previa, sin seguro médico y en español.
 
@@ -3215,16 +3215,16 @@ If you're looking for a vitamin B12 IV drip in Houston administered by medical s
       "cut treatment houston",
     ],
     features: [
-      "Cierre de heridas con suturas",
       "Limpieza y desinfección",
-      "Atención sin cita previa",
+      "Cierre de heridas con suturas",
       "Indicaciones de cuidado posterior",
+      "Atención sin cita previa",
     ],
     featuresEn: [
-      "Wound closure with sutures",
       "Cleaning and disinfection",
-      "Walk-ins welcome",
+      "Wound closure with sutures",
       "After-care instructions",
+      "Walk-ins welcome",
     ],
     longDescription: `Un corte en la cocina, en el trabajo o jugando: la mayoría se resuelve con limpieza y un vendaje, pero algunos necesitan puntos para cerrar bien, sanar más rápido y dejar menos marca. En la clínica evaluamos la herida, la cerramos con anestesia local y te decimos cómo cuidarla.
 
@@ -3315,16 +3315,16 @@ If blood is spurting or won't stop with pressure, if you can't move or feel a fi
       "wound cleaning houston",
     ],
     features: [
-      "Limpieza y desinfección",
       "Cambio de vendajes",
-      "Seguimiento de la cicatrización",
+      "Limpieza y desinfección",
       "Atención en español",
+      "Seguimiento de la cicatrización",
     ],
     featuresEn: [
-      "Cleaning and disinfection",
       "Dressing changes",
-      "Healing follow-up",
+      "Cleaning and disinfection",
       "Care in Spanish",
+      "Healing follow-up",
     ],
     longDescription: `Curar bien una herida la protege de infecciones y hace que cierre antes y deje menos marca. En Clínica Hispana Nueva Salud limpiamos, curamos y vendamos tus heridas, y te damos seguimiento hasta que cicatricen: sin cita previa, sin seguro médico y en español.
 
@@ -3449,16 +3449,16 @@ If you're looking for wound care in Houston with no appointment, in Spanish and 
       "lipoma removal houston",
     ],
     features: [
-      "Procedimientos ambulatorios",
       "Anestesia local",
-      "Extracción de lunares, quistes y lipomas",
+      "Procedimientos ambulatorios",
       "Cuidado posterior explicado",
+      "Extracción de lunares, quistes y lipomas",
     ],
     featuresEn: [
-      "Outpatient procedures",
       "Local anesthesia",
-      "Removal of moles, cysts and lipomas",
+      "Outpatient procedures",
       "After-care explained",
+      "Removal of moles, cysts and lipomas",
     ],
     longDescription: `Un lunar molesto, un quiste o un lipoma pequeño casi siempre se retiran en consulta, sin ir al hospital. En Clínica Hispana Nueva Salud realizamos cirugías menores ambulatorias con anestesia local, el mismo día: sin cita previa, sin seguro médico y en español.
 
@@ -3579,16 +3579,16 @@ If you're looking for where to remove a mole, cyst or lipoma in Houston with no 
       "boil treatment houston",
     ],
     features: [
-      "Drenaje del absceso",
       "Limpieza y desinfección",
-      "Anestesia local",
+      "Drenaje del absceso",
       "Indicaciones de cuidado posterior",
+      "Anestesia local",
     ],
     featuresEn: [
-      "Abscess drainage",
       "Cleaning and disinfection",
-      "Local anesthesia",
+      "Abscess drainage",
       "After-care instructions",
+      "Local anesthesia",
     ],
     longDescription: `Un bulto rojo, caliente y cada vez más doloroso, que a veces se llena de pus: eso suele ser un absceso, una bolsa de infección bajo la piel. Muchos no se curan solos porque el antibiótico no llega bien al interior. Lo que resuelve es abrirlo y vaciarlo, y eso lo hacemos en la clínica con anestesia local.
 
@@ -3671,16 +3671,16 @@ If red streaks spread from the lump, you get a high fever or chills, the abscess
       "toenail doctor houston",
     ],
     features: [
-      "Tratamiento de la uña encarnada",
       "Anestesia local",
-      "Alivio del dolor",
+      "Tratamiento de la uña encarnada",
       "Indicaciones de cuidado posterior",
+      "Alivio del dolor",
     ],
     featuresEn: [
-      "Ingrown toenail treatment",
       "Local anesthesia",
-      "Pain relief",
+      "Ingrown toenail treatment",
       "After-care instructions",
+      "Pain relief",
     ],
     longDescription: `Cuando el borde de la uña se clava en la piel del dedo, sobre todo en el dedo gordo del pie, cada paso duele. Si además se infecta, aparece hinchazón, pus y a veces un bulto de carne roja que sangra con facilidad. En la clínica retiramos la parte que se entierra con anestesia local para que el dolor ceda.
 
