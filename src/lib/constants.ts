@@ -1058,7 +1058,7 @@ If you're looking for a school or sports physical in Houston with no appointment
     description:
       "Clínica para la mujer en Houston, TX: papanicolaou, cultivos vaginales, ultrasonido pélvico e inyección anticonceptiva. Consulta inicial gratis, en español.",
     descriptionEn:
-      "Women's clinic in Houston, TX: Pap smear, vaginal cultures, pelvic ultrasound and the birth control shot. Free initial consultation, in Spanish. Walk-ins welcome.",
+      "Women's clinic in Houston, TX: Pap smear, vaginal cultures, pelvic ultrasound and birth control shot. Free initial consultation, in Spanish.",
     keywords: [
       "ginecologia en houston",
       "clinica para la mujer houston",
