@@ -457,9 +457,9 @@ export const SERVICES: Service[] = [
     metaTitle: "Control de Diabetes en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Diabetes Care in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Exámenes y control de diabetes, presión alta y dislipidemias (colesterol y triglicéridos), con seguimiento cercano.",
+      "Control de diabetes, hipertensión y dislipidemias en Houston, TX. Laboratorio y seguimiento en español, con precios accesibles. Sin cita y sin seguro.",
     shortDescriptionEn:
-      "Testing and management of diabetes, high blood pressure and dyslipidemia (cholesterol and triglycerides), with close follow-up.",
+      "Diabetes, hypertension and cholesterol care in Houston, TX. Lab work and follow-up in Spanish at affordable prices. Walk-ins welcome, no insurance needed.",
     description:
       "Control de diabetes, hipertensión y dislipidemias en Houston, TX. Laboratorio y seguimiento en español, con precios accesibles. Sin cita y sin seguro.",
     descriptionEn:
@@ -551,9 +551,9 @@ You don't need it. We tell you the price of lab work before doing it and look fo
     metaTitle: "Exámenes de Tiroides Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Thyroid Tests in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Diagnóstico y tratamiento de enfermedades de la tiroides (hipotiroidismo e hipertiroidismo) con seguimiento en español.",
+      "Exámenes y tratamiento de la tiroides en Houston, TX. Pruebas de laboratorio y control en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Diagnosis and treatment of thyroid conditions (hypothyroidism and hyperthyroidism) with follow-up in Spanish.",
+      "Thyroid testing and treatment on Bellfort Ave, Houston. Lab tests and follow-up in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Exámenes y tratamiento de la tiroides en Houston, TX. Pruebas de laboratorio y control en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -703,9 +703,9 @@ If you're looking for a thyroid test in Houston with no appointment, in Spanish 
     metaTitle: "Exámenes de Alergias Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Allergy Testing in Houston | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Evaluación y tratamiento de alergias estacionales, respiratorias y de la piel, con atención en español.",
+      "Exámenes y tratamiento de alergias en Houston, TX. Diagnóstico y manejo en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Evaluation and treatment of seasonal, respiratory and skin allergies, with care in Spanish.",
+      "Allergy testing and treatment in Houston, TX. Diagnosis and management in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Exámenes y tratamiento de alergias en Houston, TX. Diagnóstico y manejo en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -787,9 +787,9 @@ If a food, a medication or an insect sting is followed by swelling of the lips o
     metaTitle: "Prueba de Flu y COVID Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Flu & COVID Test in Houston | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Pruebas de detección de influenza (flu) y COVID, y tratamiento de gripe, tos y enfermedades respiratorias.",
+      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Bellfort Ave, Houston. Sin cita previa.",
     shortDescriptionEn:
-      "Influenza (flu) and COVID detection testing, plus treatment of flu, cough and respiratory illnesses.",
+      "Flu and COVID testing and respiratory illness treatment on Bellfort Ave, Houston. Walk-ins welcome. Hispanic staff and costs within everyone's reach.",
     description:
       "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Bellfort Ave, Houston. Sin cita previa.",
     descriptionEn:
@@ -923,9 +923,9 @@ If you're looking for a flu or COVID test in Houston with no appointment, in Spa
     metaTitle: "Examen Físico Escolar Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "School Physicals in Houston | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Exámenes físicos para la escuela y los deportes, rápidos y con los formularios completados.",
+      "Chequeos físicos escolares y deportivos en Bellfort Ave, Houston. Rápidos, en español y con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Physical exams for school and sports, fast and with the forms completed.",
+      "School and sports physical exams on Bellfort Ave, Houston. Fast, in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Chequeos físicos escolares y deportivos en Bellfort Ave, Houston. Rápidos, en español y con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -1196,9 +1196,9 @@ If you want gynecology care in Houston from people who speak Spanish, we're in t
     metaTitle: "Prueba de Embarazo en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Pregnancy Test in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Pruebas de embarazo confiables y orientación sobre tus siguientes pasos, en español.",
+      "Examen y diagnóstico de embarazo en Houston, TX. Pruebas confiables y orientación en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Reliable pregnancy tests and guidance on your next steps, in Spanish.",
+      "Pregnancy testing and confirmation in Houston, TX. Reliable tests and guidance in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Examen y diagnóstico de embarazo en Houston, TX. Pruebas confiables y orientación en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -1320,9 +1320,9 @@ If you're looking for where to get a blood pregnancy test in Houston with no app
     metaTitle: "Anticonceptivos en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Birth Control in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Orientación y métodos anticonceptivos (pastillas, inyección y más) para decidir con información, en español.",
+      "Tratamientos anticonceptivos en Houston, TX: orientación, pastillas e inyección. En español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Guidance and contraceptive methods (pills, injection and more) to decide with clear information, in Spanish.",
+      "Contraceptive methods on Bellfort Ave, Houston: guidance, pills and injection. In Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Tratamientos anticonceptivos en Houston, TX: orientación, pastillas e inyección. En español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -1438,9 +1438,9 @@ If you're looking for confidential, affordable birth control counseling in Houst
     metaTitle: "Retiro de Implante del Brazo: Síntomas y Cuidados Después",
     metaTitleEn: "Implant Removal in Houston | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Retiro seguro de implantes anticonceptivos subdérmicos del brazo, por personal capacitado.",
+      "¿Duele quitarse el implante del brazo o se puede retirar antes de tiempo? Te explicamos el retiro, los síntomas y los cuidados después. En Houston, sin cita.",
     shortDescriptionEn:
-      "Safe removal of subdermal arm contraceptive implants by trained staff.",
+      "Subdermal implant removal on Bellfort Ave, Houston, a safe procedure in Spanish. With affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "¿Duele quitarse el implante del brazo o se puede retirar antes de tiempo? Te explicamos el retiro, los síntomas y los cuidados después. En Houston, sin cita.",
     descriptionEn:
@@ -1571,9 +1571,9 @@ If you're looking for where to get the arm implant removed in Houston with no ap
     metaTitle: "Salud del Hombre en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Men's Health Exams in Houston | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Exámenes de salud del hombre: antígeno prostático (PSA), perfil hormonal y chequeo general, en español.",
+      "Exámenes del hombre en Houston, TX: PSA y perfil hormonal. Laboratorio y atención en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Men's health exams: prostate antigen (PSA), hormone profile and general checkup, in Spanish.",
+      "Men's health exams in Houston, TX: PSA and hormone profile. Lab work and care in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Exámenes del hombre en Houston, TX: PSA y perfil hormonal. Laboratorio y atención en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -1700,9 +1700,9 @@ If you're looking for a prostate (PSA) or testosterone test in Houston with no a
     metaTitle: "Exámenes de Sangre Sin Cita en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Walk-In Blood Tests in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Análisis de sangre completos con resultados rápidos e interpretación en español, sin cita previa.",
+      "Análisis de sangre en Houston, TX: biometría, química, glucosa, colesterol y más. Resultados en español, con precios accesibles. Sin cita y sin seguro.",
     shortDescriptionEn:
-      "Complete blood work with fast results and results explained in Spanish, no appointment needed.",
+      "Blood tests in Houston, TX: CBC, chemistry, glucose, cholesterol and more. Results in Spanish at affordable prices. Walk-ins welcome, no insurance needed.",
     description:
       "Análisis de sangre en Houston, TX: biometría, química, glucosa, colesterol y más. Resultados en español, con precios accesibles. Sin cita y sin seguro.",
     descriptionEn:
@@ -1972,9 +1972,9 @@ We are a Hispanic clinic near you in Houston, in the Bellfort / Hobby area: we r
     metaTitle: "Examen de Heces en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Stool Test in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Análisis de heces fecales para detectar infecciones y problemas digestivos, en español.",
+      "Exámenes de heces fecales en Houston, TX. Detección de parásitos e infecciones, en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Stool analysis to detect infections and digestive problems, in Spanish.",
+      "Stool tests on Bellfort Ave, Houston. Detection of parasites and infections, in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Exámenes de heces fecales en Houston, TX. Detección de parásitos e infecciones, en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -2068,9 +2068,9 @@ If you see blood, have tar-black stools, a high fever, dehydration or very sever
     metaTitle: "Prueba de Strep en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Strep Test in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Prueba rápida de estreptococo (strep) para el dolor de garganta, con resultado el mismo día.",
+      "Prueba de estreptococo (strep test) en Houston, TX. Resultado rápido y tratamiento en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Rapid strep test for sore throat, with same-day result.",
+      "Strep test on Bellfort Ave, Houston. Fast result and treatment in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Prueba de estreptococo (strep test) en Houston, TX. Resultado rápido y tratamiento en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -2160,9 +2160,9 @@ We treat the symptoms: fluids, pain relief and rest. Antibiotics don't work agai
     metaTitle: "Prueba de Tuberculosis Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "TB Test in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Prueba de tuberculosis (PPD) para trabajo, escuela o trámites, con lectura en español.",
+      "Examen de tuberculosis (TB/PPD) en Houston, TX. Para trabajo y escuela, en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Tuberculosis (PPD) test for work, school or paperwork, with reading in Spanish.",
+      "Tuberculosis (TB/PPD) test on Bellfort Ave, Houston. For work and school, in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Examen de tuberculosis (TB/PPD) en Houston, TX. Para trabajo y escuela, en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -2252,9 +2252,9 @@ A cough lasting more than three weeks, coughing up blood, fever, night sweats or
     metaTitle: "Pruebas de ETS en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "STD Testing in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Pruebas de enfermedades de transmisión sexual confidenciales y sin juicios, con tratamiento.",
+      "Pruebas de ETS/STD confidenciales en Bellfort Ave, Houston. Resultados y tratamiento en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Confidential, judgment-free sexually transmitted disease testing, with treatment.",
+      "Confidential STD testing on Bellfort Ave, Houston. Results and treatment in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Pruebas de ETS/STD confidenciales en Bellfort Ave, Houston. Resultados y tratamiento en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -2378,9 +2378,9 @@ If you're looking for confidential STD testing in Houston, in Spanish and at an 
     metaTitle: "Examen de Drogas en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Drug & Alcohol Test Houston | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Pruebas de alcohol y drogas para trabajo y trámites, rápidas y con documentación.",
+      "Exámenes de alcohol y drogas en Houston, TX. Para empleo y trámites, en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Alcohol and drug testing for work and paperwork, fast and with documentation.",
+      "Alcohol and drug testing in Houston, TX. For employment and paperwork, in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Exámenes de alcohol y drogas en Houston, TX. Para empleo y trámites, en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -2502,9 +2502,9 @@ If you're looking for a pre-employment drug test in Houston with no appointment,
     metaTitle: "Electrocardiograma en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "EKG Test in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Electrocardiograma (EKG) rápido y sin dolor para evaluar la salud de tu corazón, en español.",
+      "Electrocardiograma EKG en Houston, TX, rápido y sin dolor. Resultados y atención en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Fast, painless electrocardiogram (EKG) to evaluate your heart health, in Spanish.",
+      "Electrocardiogram EKG in Houston, TX, fast and painless. Results and care in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Electrocardiograma EKG en Houston, TX, rápido y sin dolor. Resultados y atención en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -2598,9 +2598,9 @@ That's a job for 911, not the clinic. Heavy chest pressure along with breathless
     metaTitle: "Ultrasonido y Ecosonograma Sin Cita en Houston, TX",
     metaTitleEn: "Walk-In Ultrasound & Sonogram in Houston, TX",
     shortDescription:
-      "Ultrasonidos diagnósticos y de embarazo con equipo moderno y atención en español.",
+      "Ultrasonido y ecosonograma (ecografía) en Houston, TX: abdominal, pélvico y de embarazo. En español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Diagnostic and pregnancy ultrasounds with modern equipment and care in Spanish.",
+      "Ultrasound and sonogram in Houston, TX: abdominal, pelvic and pregnancy. In Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Ultrasonido y ecosonograma (ecografía) en Houston, TX: abdominal, pélvico y de embarazo. En español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -2885,9 +2885,9 @@ If you're looking for a DOT physical in Houston with no appointment, in Spanish 
     metaTitle: "Examen Médico I-693 en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "I-693 Exam in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Examen médico de inmigración con médico autorizado por USCIS y el Formulario I-693 sellado.",
+      "Examen médico de inmigración I-693 en Bellfort Ave, Houston con médico autorizado por USCIS. Vacunas y formulario sellado. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Immigration medical exam with a USCIS-authorized physician and the sealed Form I-693.",
+      "I-693 immigration medical exam on Bellfort Ave, Houston with a USCIS-authorized physician. Vaccines and sealed form. Walk-ins welcome, no insurance needed.",
     description:
       "Examen médico de inmigración I-693 en Bellfort Ave, Houston con médico autorizado por USCIS. Vacunas y formulario sellado. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -2973,9 +2973,9 @@ For a more detailed walkthrough, read our [I-693 exam guide](/en/blog/guia-exame
     metaTitle: "Vacunas en Houston, TX | Clínica Hispana Nueva Salud",
     metaTitleEn: "Vaccines in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Vacuna contra la influenza (flu) y toxoide tetánico, aplicadas por personal médico, en español.",
+      "Vacunas de flu y toxoide tetánico en Houston, TX. Aplicación por personal médico en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Influenza (flu) vaccine and tetanus toxoid, administered by medical staff, in Spanish.",
+      "Flu and tetanus vaccines in Houston, TX. Administered by medical staff in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Vacunas de flu y toxoide tetánico en Houston, TX. Aplicación por personal médico en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -3093,9 +3093,9 @@ If you're looking for where to get a flu shot or tetanus booster in Houston with
     metaTitle: "Suero de Vitamina B12 Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Vitamin B12 IV Therapy Houston | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Suero intravenoso de vitamina B12, aplicado por personal médico.",
+      "Suero de vitamina B12 (terapia IV) en Bellfort Ave, Houston. En español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Intravenous vitamin B12 drip, administered by medical staff.",
+      "Vitamin B12 IV therapy on Bellfort Ave, Houston. In Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Suero de vitamina B12 (terapia IV) en Bellfort Ave, Houston. En español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -3195,9 +3195,9 @@ If you're looking for a vitamin B12 IV drip in Houston administered by medical s
     metaTitle: "Suturas de Heridas en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Stitches in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Suturas (puntos) para cerrar heridas de forma segura, sin cita previa y en español.",
+      "Suturas de heridas en Houston, TX. Cierre de cortes y heridas en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Sutures (stitches) to close wounds safely, walk-ins welcome and in Spanish.",
+      "Wound suturing on Bellfort Ave, Houston. Closing cuts and wounds in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Suturas de heridas en Houston, TX. Cierre de cortes y heridas en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -3295,9 +3295,9 @@ If blood is spurting or won't stop with pressure, if you can't move or feel a fi
     metaTitle: "Curación de Heridas Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Wound Care in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Limpieza, curación y cambio de vendajes de heridas para una buena cicatrización, en español.",
+      "Cura y curación de heridas en Bellfort Ave, Houston. Limpieza y vendajes en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Cleaning, wound care and dressing changes for proper healing, in Spanish.",
+      "Wound care on Bellfort Ave, Houston. Cleaning and dressings in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Cura y curación de heridas en Bellfort Ave, Houston. Limpieza y vendajes en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -3429,9 +3429,9 @@ If you're looking for wound care in Houston with no appointment, in Spanish and 
     metaTitle: "Cirugías Menores en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Minor Surgery in Houston, TX | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Procedimientos de cirugía menor ambulatoria (lunares, quistes, lipomas) con anestesia local.",
+      "Cirugías menores en Houston, TX: lunares, quistes y lipomas. Procedimiento ambulatorio en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Minor outpatient surgical procedures (moles, cysts, lipomas) with local anesthesia.",
+      "Minor surgery in Houston, TX: moles, cysts and lipomas. Outpatient procedure in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Cirugías menores en Houston, TX: lunares, quistes y lipomas. Procedimiento ambulatorio en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -3559,9 +3559,9 @@ If you're looking for where to remove a mole, cyst or lipoma in Houston with no 
     metaTitle: "Drenaje de Abscesos Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Abscess Drainage in Houston | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Drenaje de abscesos e infecciones de piel para aliviar el dolor y favorecer la curación.",
+      "Drenaje de abscesos en Bellfort Ave, Houston. Tratamiento de infecciones de piel en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Drainage of abscesses and skin infections to relieve pain and promote healing.",
+      "Abscess drainage on Bellfort Ave, Houston. Treatment of skin infections in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Drenaje de abscesos en Bellfort Ave, Houston. Tratamiento de infecciones de piel en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
@@ -3651,9 +3651,9 @@ If red streaks spread from the lump, you get a high fever or chills, the abscess
     metaTitle: "Uñas Encarnadas en Houston | Clínica Hispana Nueva Salud",
     metaTitleEn: "Ingrown Toenail in Houston | Clínica Hispana Nueva Salud",
     shortDescription:
-      "Tratamiento de uñas encarnadas para aliviar el dolor y prevenir infecciones, en español.",
+      "Extracción de uñas encarnadas en Houston, TX. Procedimiento con anestesia local en español, con precios accesibles. Sin cita y sin seguro médico.",
     shortDescriptionEn:
-      "Ingrown toenail treatment to relieve pain and prevent infection, in Spanish.",
+      "Ingrown toenail removal in Houston, TX. Procedure with local anesthesia in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     description:
       "Extracción de uñas encarnadas en Houston, TX. Procedimiento con anestesia local en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
