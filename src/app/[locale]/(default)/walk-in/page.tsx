@@ -25,90 +25,132 @@ import type { Locale } from "@/types";
 import { metaUnica } from "@/lib/meta-unica";
 // COPY local bilingüe (sin message keys), propio de esta landing.
 const COPY = {
-  es: {
-    metaTitle: "Clínica Hispana Sin Cita en Houston - Walk-in en Español",
-    metaDescription:
-      "Clínica hispana sin cita previa en Houston: atención en español, precios accesibles y sin necesidad de seguro. Abierto de lunes a domingo de 9 AM a 9 PM.",
-    eyebrow: "Atención sin cita previa",
-    title: "Te atendemos hoy en tu clínica hispana, sin cita y en español",
-    subtitle:
-      "No necesitas agendar. Llega a Clínica Hispana Nueva Salud cuando lo necesites: te recibimos con precios accesibles y sin necesidad de seguro, todos los días de 9 AM a 9 PM.",
-    call: "Llamar ahora",
-    directions: "Cómo llegar",
-    benefitsTitle: "Por qué venir sin cita",
-    benefits: [
-      { title: "Sin cita previa", body: "Llega cuando puedas; te atendemos el mismo día." },
-      { title: "Sin seguro necesario", body: "Precios accesibles y transparentes para todos." },
-      { title: "100% en español", body: "Un equipo que te escucha y te explica en tu idioma." },
-      { title: "Todos los días", body: "Abierto de lunes a domingo, de 9 AM a 9 PM." },
-    ],
-    stepsTitle: "Cómo funciona",
-    steps: [
-      { n: "1", title: "Llega o llama", body: "Ven directamente o llámanos para avisar que vas en camino." },
-      { n: "2", title: "Te evaluamos", body: "Nuestro equipo médico te atiende en español el mismo día." },
-      { n: "3", title: "Recibes tu plan", body: "Diagnóstico, tratamiento y los siguientes pasos, claros." },
-    ],
-    faqTitle: "Preguntas frecuentes",
-    faqs: [
+  "es": {
+    "metaTitle": "Clínica Hispana Sin Cita en Houston - Walk-in en Español",
+    "metaDescription": "Clínica hispana sin cita previa en Houston: atención en español, precios accesibles y sin necesidad de seguro. Abierto de lunes a domingo de 9 AM a 9 PM.",
+    "eyebrow": "Bellfort Ave · atención inmediata",
+    "title": "Clínica en Bellfort que te recibe sin cita y sin seguro",
+    "subtitle": "A Clínica Hispana Nueva Salud se viene directo. Estamos de lunes a domingo de 9 AM a 9 PM y la consulta es en español, con el precio aclarado desde el principio.",
+    "call": "Llamar ahora",
+    "directions": "Cómo llegar",
+    "benefitsTitle": "Razones para pasar hoy",
+    "benefits": [
       {
-        question: "¿De verdad no necesito cita?",
-        answer: "Correcto. Puedes llegar sin cita de lunes a domingo de 9 AM a 9 PM.",
+        "title": "Sin apartar hora",
+        "body": "Ven directo desde el trabajo o la casa."
       },
       {
-        question: "¿Atienden si no tengo seguro?",
-        answer: "Sí. No necesitas seguro médico; manejamos precios accesibles.",
+        "title": "Seguro opcional",
+        "body": "La falta de seguro no te deja fuera."
       },
       {
-        question: "¿Qué servicios puedo recibir sin cita?",
-        answer:
-          "Consultas de medicina familiar, laboratorio, exámenes, tratamiento de infecciones y más.",
+        "title": "Explicaciones claras",
+        "body": "En español y sin tecnicismos."
       },
+      {
+        "title": "Abierto a diario",
+        "body": "Lunes a domingo de 9 AM a 9 PM."
+      }
     ],
-    finalTitle: "Estamos abiertos. Ven cuando nos necesites.",
-    finalBody: "7640 Bellfort Ave Ste A, Houston, TX 77061",
+    "stepsTitle": "De la entrada a la salida",
+    "steps": [
+      {
+        "n": "1",
+        "title": "Llegas",
+        "body": "Cuéntale a recepción el motivo de tu visita."
+      },
+      {
+        "n": "2",
+        "title": "Te revisan",
+        "body": "El equipo médico te examina y decide si necesitas pruebas."
+      },
+      {
+        "n": "3",
+        "title": "Te orientan",
+        "body": "Recibes tratamiento e instrucciones para seguir en casa."
+      }
+    ],
+    "faqTitle": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "question": "¿Es obligatorio pedir cita?",
+        "answer": "No lo es. Puedes presentarte de lunes a domingo de 9 AM a 9 PM."
+      },
+      {
+        "question": "¿Reciben a personas sin seguro?",
+        "answer": "Sí, a diario. Solo cubres el costo de tu consulta."
+      },
+      {
+        "question": "¿Qué puedo resolver en una visita sin cita?",
+        "answer": "Consulta general, pruebas de laboratorio, infecciones, alergias, control de enfermedades crónicas y más."
+      }
+    ],
+    "finalTitle": "Pasa por Bellfort cuando te haga falta.",
+    "finalBody": "7640 Bellfort Ave Ste A, Houston, TX 77061"
   },
-  en: {
-    metaTitle: "Hispanic Walk-in Clinic in Houston - No Appointment",
-    metaDescription:
-      "Walk-in care at a Hispanic clinic in Houston, in Spanish, with affordable pricing, no insurance required. Open Monday to Sunday, 9 AM to 9 PM.",
-    eyebrow: "Walk-ins welcome",
-    title: "Your Hispanic clinic sees you today—no appointment, in Spanish",
-    subtitle:
-      "No need to schedule. Come to Clínica Hispana Nueva Salud whenever you need: we see you with affordable pricing and no insurance required, every day from 9 AM to 9 PM.",
-    call: "Call now",
-    directions: "Get directions",
-    benefitsTitle: "Why walk in",
-    benefits: [
-      { title: "No appointment", body: "Come when you can; we see you the same day." },
-      { title: "No insurance needed", body: "Affordable, transparent pricing for everyone." },
-      { title: "100% in Spanish", body: "A team that listens and explains in your language." },
-      { title: "Every day", body: "Open Monday to Sunday, 9 AM to 9 PM." },
-    ],
-    stepsTitle: "How it works",
-    steps: [
-      { n: "1", title: "Walk in or call", body: "Come directly or call to let us know you're on the way." },
-      { n: "2", title: "We evaluate you", body: "Our medical team sees you in Spanish the same day." },
-      { n: "3", title: "Get your plan", body: "Clear diagnosis, treatment and next steps." },
-    ],
-    faqTitle: "Frequently asked questions",
-    faqs: [
+  "en": {
+    "metaTitle": "Hispanic Walk-in Clinic in Houston - No Appointment",
+    "metaDescription": "Walk-in care at a Hispanic clinic in Houston, in Spanish, with affordable pricing, no insurance required. Open Monday to Sunday, 9 AM to 9 PM.",
+    "eyebrow": "Bellfort Ave · immediate care",
+    "title": "A Bellfort clinic that takes you without appointment or insurance",
+    "subtitle": "You come straight to Clínica Hispana Nueva Salud. We're here Monday to Sunday from 9 AM to 9 PM and the visit is in Spanish, with the price made clear from the start.",
+    "call": "Call now",
+    "directions": "Get directions",
+    "benefitsTitle": "Reasons to stop by today",
+    "benefits": [
       {
-        question: "Do I really not need an appointment?",
-        answer: "Correct. You can walk in Monday to Sunday from 9 AM to 9 PM.",
+        "title": "No time slot",
+        "body": "Come straight from work or home."
       },
       {
-        question: "Do you see patients without insurance?",
-        answer: "Yes. You don't need insurance; we offer affordable pricing.",
+        "title": "Insurance optional",
+        "body": "Lacking insurance doesn't leave you out."
       },
       {
-        question: "Which services can I get as a walk-in?",
-        answer:
-          "Family medicine visits, lab work, exams, infection treatment and more.",
+        "title": "Clear explanations",
+        "body": "In Spanish and without jargon."
       },
+      {
+        "title": "Open daily",
+        "body": "Monday to Sunday from 9 AM to 9 PM."
+      }
     ],
-    finalTitle: "We're open. Come whenever you need us.",
-    finalBody: "7640 Bellfort Ave Ste A, Houston, TX 77061",
-  },
+    "stepsTitle": "From entrance to exit",
+    "steps": [
+      {
+        "n": "1",
+        "title": "You arrive",
+        "body": "Tell the front desk why you came."
+      },
+      {
+        "n": "2",
+        "title": "You're examined",
+        "body": "The medical team checks you and decides whether tests are needed."
+      },
+      {
+        "n": "3",
+        "title": "You get guidance",
+        "body": "You receive treatment and instructions to follow at home."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faqs": [
+      {
+        "question": "Is an appointment mandatory?",
+        "answer": "It isn't. You may come in Monday to Sunday from 9 AM to 9 PM."
+      },
+      {
+        "question": "Do you take people without insurance?",
+        "answer": "Yes, daily. You only cover the cost of your visit."
+      },
+      {
+        "question": "What can I get done in a walk-in visit?",
+        "answer": "General visits, lab tests, infections, allergies, chronic condition follow-up and more."
+      }
+    ],
+    "finalTitle": "Stop by Bellfort whenever you need it.",
+    "finalBody": "7640 Bellfort Ave Ste A, Houston, TX 77061"
+  }
 } as const;
 
 const BENEFIT_ICONS = [DoorOpen, Wallet, HeartHandshake, Clock];
