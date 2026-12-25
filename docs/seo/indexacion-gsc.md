@@ -14,6 +14,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 128 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
 
+- [ ] https://www.hispananuevasalud.com/blog/anemia-cansancio-hemoglobina-analisis-sangre  — post nuevo 2026-12-25 (blog semanal)
+- [ ] https://www.hispananuevasalud.com/en/blog/anemia-cansancio-hemoglobina-analisis-sangre  — post nuevo 2026-12-25 (blog semanal)
 - [ ] https://www.hispananuevasalud.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.hispananuevasalud.com/en/promociones  — cambiada 2026-12-25
 - [ ] https://www.hispananuevasalud.com/  — cambiada 2026-12-25
@@ -22,8 +24,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispananuevasalud.com/en/services/ginecologia  — cambiada 2026-12-25
 - [ ] https://www.hispananuevasalud.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-24
 - [ ] https://www.hispananuevasalud.com/walk-in  — cambiada 2026-12-24
-- [ ] https://www.hispananuevasalud.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-24
-- [ ] https://www.hispananuevasalud.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
 
 ## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
@@ -33,6 +33,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispananuevasalud.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
 - [ ] https://www.hispananuevasalud.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
 - [ ] https://www.hispananuevasalud.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-24
+
+## Tanda 135 — cambios del 2026-12-25 (devueltas de la tanda enviada hoy por el post del blog semanal)
+
+- [ ] https://www.hispananuevasalud.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-25
+- [ ] https://www.hispananuevasalud.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-25
 
 ## Tanda 131
 
