@@ -557,7 +557,7 @@ You don't need it. We tell you the price of lab work before doing it and look fo
     description:
       "Exámenes y tratamiento de la tiroides en Houston, TX. Pruebas de laboratorio y control en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "Thyroid testing and treatment in Houston, TX. Lab tests and follow-up in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Thyroid testing and treatment on Bellfort Ave, Houston. Lab tests and follow-up in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "tiroides houston",
       "examen de tiroides houston",
@@ -791,9 +791,9 @@ If a food, a medication or an insect sting is followed by swelling of the lips o
     shortDescriptionEn:
       "Influenza (flu) and COVID detection testing, plus treatment of flu, cough and respiratory illnesses.",
     description:
-      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Houston, TX. Sin cita previa, en español.",
+      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Bellfort Ave, Houston. Sin cita previa.",
     descriptionEn:
-      "Flu and COVID testing and respiratory illness treatment in Houston, TX. Walk-ins welcome, in Spanish.",
+      "Flu and COVID testing and respiratory illness treatment on Bellfort Ave, Houston. Walk-ins welcome. Hispanic staff and costs within everyone's reach.",
     keywords: [
       "prueba de covid houston",
       "prueba de flu houston",
@@ -927,9 +927,9 @@ If you're looking for a flu or COVID test in Houston with no appointment, in Spa
     shortDescriptionEn:
       "Physical exams for school and sports, fast and with the forms completed.",
     description:
-      "Chequeos físicos escolares y deportivos en Houston, TX. Rápidos, en español y con precios accesibles. Sin cita y sin seguro médico.",
+      "Chequeos físicos escolares y deportivos en Bellfort Ave, Houston. Rápidos, en español y con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "School and sports physical exams in Houston, TX. Fast, in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "School and sports physical exams on Bellfort Ave, Houston. Fast, in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "examen fisico escolar houston",
       "physical para la escuela houston",
@@ -1326,7 +1326,7 @@ If you're looking for where to get a blood pregnancy test in Houston with no app
     description:
       "Tratamientos anticonceptivos en Houston, TX: orientación, pastillas e inyección. En español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "Contraceptive methods in Houston, TX: guidance, pills and injection. In Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Contraceptive methods on Bellfort Ave, Houston: guidance, pills and injection. In Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "anticonceptivos houston",
       "metodos anticonceptivos houston",
@@ -1444,7 +1444,7 @@ If you're looking for confidential, affordable birth control counseling in Houst
     description:
       "¿Duele quitarse el implante del brazo o se puede retirar antes de tiempo? Te explicamos el retiro, los síntomas y los cuidados después. En Houston, sin cita.",
     descriptionEn:
-      "Subdermal implant removal in Houston, TX, a safe procedure in Spanish. With affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Subdermal implant removal on Bellfort Ave, Houston, a safe procedure in Spanish. With affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "extraccion de implante subdermico houston",
       "quitar implante del brazo houston",
@@ -1854,9 +1854,9 @@ If you're looking for blood tests in Houston with no appointment, no insurance a
     shortDescriptionEn:
       "In-clinic urinalysis and urinary infection treatment, in Spanish.",
     description:
-      "Examen de orina y tratamiento de infecciones urinarias en Houston, TX. En español, con precios accesibles. Sin cita y sin seguro médico.",
+      "Examen de orina y tratamiento de infecciones urinarias en Bellfort Ave, Houston. En español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "Urinalysis and urinary infection treatment in Houston, TX. In Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Urinalysis and urinary infection treatment on Bellfort Ave, Houston. In Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "examen de orina houston",
       "infeccion urinaria houston",
@@ -1978,7 +1978,7 @@ We are a Hispanic clinic near you in Houston, in the Bellfort / Hobby area: we r
     description:
       "Exámenes de heces fecales en Houston, TX. Detección de parásitos e infecciones, en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "Stool tests in Houston, TX. Detection of parasites and infections, in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Stool tests on Bellfort Ave, Houston. Detection of parasites and infections, in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "examen de heces houston",
       "analisis de heces fecales houston",
@@ -2074,7 +2074,7 @@ If you see blood, have tar-black stools, a high fever, dehydration or very sever
     description:
       "Prueba de estreptococo (strep test) en Houston, TX. Resultado rápido y tratamiento en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "Strep test in Houston, TX. Fast result and treatment in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Strep test on Bellfort Ave, Houston. Fast result and treatment in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "prueba de estreptococo houston",
       "strep test houston",
@@ -2166,7 +2166,7 @@ We treat the symptoms: fluids, pain relief and rest. Antibiotics don't work agai
     description:
       "Examen de tuberculosis (TB/PPD) en Houston, TX. Para trabajo y escuela, en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "Tuberculosis (TB/PPD) test in Houston, TX. For work and school, in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Tuberculosis (TB/PPD) test on Bellfort Ave, Houston. For work and school, in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "examen de tuberculosis houston",
       "prueba ppd houston",
@@ -2256,9 +2256,9 @@ A cough lasting more than three weeks, coughing up blood, fever, night sweats or
     shortDescriptionEn:
       "Confidential, judgment-free sexually transmitted disease testing, with treatment.",
     description:
-      "Pruebas de ETS/STD confidenciales en Houston, TX. Resultados y tratamiento en español, con precios accesibles. Sin cita y sin seguro médico.",
+      "Pruebas de ETS/STD confidenciales en Bellfort Ave, Houston. Resultados y tratamiento en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "Confidential STD testing in Houston, TX. Results and treatment in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Confidential STD testing on Bellfort Ave, Houston. Results and treatment in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "prueba std houston",
       "examen de transmision sexual houston",
@@ -2725,9 +2725,9 @@ If you're looking for an affordable ultrasound in Houston in Spanish, we're near
     shortDescriptionEn:
       "DOT physical exam for commercial drivers (CDL), walk-in and in Spanish.",
     description:
-      "Examen físico DOT en Houston, TX para licencia CDL, en español. Con precios accesibles. Sin cita y sin seguro médico.",
+      "Examen físico DOT en Bellfort Ave, Houston para licencia CDL, en español. Con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "DOT physical exam in Houston, TX for CDL license, in Spanish. With affordable pricing. Walk-ins welcome, no insurance needed.",
+      "DOT physical exam on Bellfort Ave, Houston for CDL license, in Spanish. With affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "examen dot houston",
       "examen fisico dot houston español",
@@ -2889,9 +2889,9 @@ If you're looking for a DOT physical in Houston with no appointment, in Spanish 
     shortDescriptionEn:
       "Immigration medical exam with a USCIS-authorized physician and the sealed Form I-693.",
     description:
-      "Examen médico de inmigración I-693 en Houston, TX con médico autorizado por USCIS. Vacunas y formulario sellado. Sin cita y sin seguro médico.",
+      "Examen médico de inmigración I-693 en Bellfort Ave, Houston con médico autorizado por USCIS. Vacunas y formulario sellado. Sin cita y sin seguro médico.",
     descriptionEn:
-      "I-693 immigration medical exam in Houston, TX with a USCIS-authorized physician. Vaccines and sealed form. Walk-ins welcome, no insurance needed.",
+      "I-693 immigration medical exam on Bellfort Ave, Houston with a USCIS-authorized physician. Vaccines and sealed form. Walk-ins welcome, no insurance needed.",
     keywords: [
       "examen de inmigracion houston",
       "examen medico i-693 houston",
@@ -3097,9 +3097,9 @@ If you're looking for where to get a flu shot or tetanus booster in Houston with
     shortDescriptionEn:
       "Intravenous vitamin B12 drip, administered by medical staff.",
     description:
-      "Suero de vitamina B12 (terapia IV) en Houston, TX. En español, con precios accesibles. Sin cita y sin seguro médico.",
+      "Suero de vitamina B12 (terapia IV) en Bellfort Ave, Houston. En español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "Vitamin B12 IV therapy in Houston, TX. In Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Vitamin B12 IV therapy on Bellfort Ave, Houston. In Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "sueros vitaminados houston",
       "terapia iv houston",
@@ -3201,7 +3201,7 @@ If you're looking for a vitamin B12 IV drip in Houston administered by medical s
     description:
       "Suturas de heridas en Houston, TX. Cierre de cortes y heridas en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "Wound suturing in Houston, TX. Closing cuts and wounds in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Wound suturing on Bellfort Ave, Houston. Closing cuts and wounds in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "suturas houston",
       "puntos para herida houston",
@@ -3299,9 +3299,9 @@ If blood is spurting or won't stop with pressure, if you can't move or feel a fi
     shortDescriptionEn:
       "Cleaning, wound care and dressing changes for proper healing, in Spanish.",
     description:
-      "Cura y curación de heridas en Houston, TX. Limpieza y vendajes en español, con precios accesibles. Sin cita y sin seguro médico.",
+      "Cura y curación de heridas en Bellfort Ave, Houston. Limpieza y vendajes en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "Wound care in Houston, TX. Cleaning and dressings in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Wound care on Bellfort Ave, Houston. Cleaning and dressings in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "curacion de heridas houston",
       "cura de heridas houston",
@@ -3563,9 +3563,9 @@ If you're looking for where to remove a mole, cyst or lipoma in Houston with no 
     shortDescriptionEn:
       "Drainage of abscesses and skin infections to relieve pain and promote healing.",
     description:
-      "Drenaje de abscesos en Houston, TX. Tratamiento de infecciones de piel en español, con precios accesibles. Sin cita y sin seguro médico.",
+      "Drenaje de abscesos en Bellfort Ave, Houston. Tratamiento de infecciones de piel en español, con precios accesibles. Sin cita y sin seguro médico.",
     descriptionEn:
-      "Abscess drainage in Houston, TX. Treatment of skin infections in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
+      "Abscess drainage on Bellfort Ave, Houston. Treatment of skin infections in Spanish, with affordable pricing. Walk-ins welcome, no insurance needed.",
     keywords: [
       "drenaje de absceso houston",
       "drenar absceso houston",
