@@ -12,18 +12,18 @@ Propiedad: `https://www.hispananuevasalud.com/` (prefijo de URL), cuenta **clini
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 128 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
+## Tanda 128 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
 
-- [ ] https://www.hispananuevasalud.com/blog/anemia-cansancio-hemoglobina-analisis-sangre  — post nuevo 2026-12-25 (blog semanal)
-- [ ] https://www.hispananuevasalud.com/en/blog/anemia-cansancio-hemoglobina-analisis-sangre  — post nuevo 2026-12-25 (blog semanal)
-- [ ] https://www.hispananuevasalud.com/promociones  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/en  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/en/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-24
-- [ ] https://www.hispananuevasalud.com/walk-in  — cambiada 2026-12-24
+- [x] https://www.hispananuevasalud.com/blog/anemia-cansancio-hemoglobina-analisis-sangre  — post nuevo 2026-12-25 (blog semanal)
+- [x] https://www.hispananuevasalud.com/en/blog/anemia-cansancio-hemoglobina-analisis-sangre  — post nuevo 2026-12-25 (blog semanal)
+- [x] https://www.hispananuevasalud.com/promociones  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/en  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/en/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-24
+- [x] https://www.hispananuevasalud.com/walk-in  — cambiada 2026-12-24
 
 ## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
