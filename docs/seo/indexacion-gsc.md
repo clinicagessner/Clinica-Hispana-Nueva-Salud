@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispananuevasalud.com/` (prefijo de URL), cuenta **clinicahispananuevasalud@gmail.com**. Límite: 10 peticiones al día.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 82 de 114 URLs del sitemap indexadas · 32 sin indexar (12 descubierta sin indexar · 10 desconocida · 8 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-26; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 82 de 114 URLs del sitemap indexadas · 32 sin indexar (12 descubierta sin indexar · 10 desconocida · 8 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 53 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
+## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026
 
 - [ ] https://www.hispananuevasalud.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-24
 - [ ] https://www.hispananuevasalud.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
@@ -21,23 +21,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispananuevasalud.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
 - [ ] https://www.hispananuevasalud.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
 - [ ] https://www.hispananuevasalud.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-24
-
-## Tanda 135 — cambios del 2026-12-25 (devueltas de la tanda enviada hoy por el post del blog semanal)
-
 - [ ] https://www.hispananuevasalud.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-25
 - [ ] https://www.hispananuevasalud.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-25
+- [ ] https://www.hispananuevasalud.com/en/walk-in  — cambiada 2026-12-25
+- [ ] https://www.hispananuevasalud.com/en/services  — cambiada 2026-12-25
 
 ## Tanda 136 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)
 
-- [ ] https://www.hispananuevasalud.com/  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/en  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/walk-in  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/en/walk-in  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/en/services  — cambiada 2026-12-25
 - [ ] https://www.hispananuevasalud.com/services/extraccion-implantes  — cambiada 2026-12-25
 - [ ] https://www.hispananuevasalud.com/services/examenes-sangre  — cambiada 2026-12-25
 - [ ] https://www.hispananuevasalud.com/services/ultrasonido  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/services/ginecologia  — cambiada 2026-12-25
 
 ## Tanda 137
 
