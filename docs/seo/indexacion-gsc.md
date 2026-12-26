@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026
+## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.hispananuevasalud.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-24
-- [ ] https://www.hispananuevasalud.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
-- [ ] https://www.hispananuevasalud.com/services  — cambiada 2026-12-24
-- [ ] https://www.hispananuevasalud.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
-- [ ] https://www.hispananuevasalud.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
-- [ ] https://www.hispananuevasalud.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-24
-- [ ] https://www.hispananuevasalud.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/en/walk-in  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/en/services  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-24
+- [x] https://www.hispananuevasalud.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
+- [x] https://www.hispananuevasalud.com/services  — cambiada 2026-12-24
+- [x] https://www.hispananuevasalud.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
+- [x] https://www.hispananuevasalud.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-24
+- [x] https://www.hispananuevasalud.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-24
+- [x] https://www.hispananuevasalud.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/en/walk-in  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/en/services  — cambiada 2026-12-25
 
 ## Tanda 136 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)
 
