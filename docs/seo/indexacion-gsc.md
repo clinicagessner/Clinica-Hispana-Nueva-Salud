@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 136 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 27/12/2026
+## Tanda 136 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
 
-- [ ] https://www.hispananuevasalud.com/services/extraccion-implantes  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/services/examenes-sangre  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/services/ultrasonido  — cambiada 2026-12-25
-- [ ] https://www.hispananuevasalud.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · 1826 impr.
-- [ ] https://www.hispananuevasalud.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-06 · indexada · pedida 2026-10-05 · 1469 impr.
-- [ ] https://www.hispananuevasalud.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-12 · indexada · pedida 2026-10-29 · 1272 impr.
-- [ ] https://www.hispananuevasalud.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-11-24 · 780 impr.
-- [ ] https://www.hispananuevasalud.com/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-10-11 · 698 impr.
-- [ ] https://www.hispananuevasalud.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-11-29 · 687 impr.
-- [ ] https://www.hispananuevasalud.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-11-26 · indexada · pedida 2026-10-06 · 532 impr.
+- [x] https://www.hispananuevasalud.com/services/extraccion-implantes  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/services/examenes-sangre  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/services/ultrasonido  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · 1826 impr.
+- [x] https://www.hispananuevasalud.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-06 · indexada · pedida 2026-10-05 · 1469 impr.
+- [x] https://www.hispananuevasalud.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-12 · indexada · pedida 2026-10-29 · 1272 impr.
+- [x] https://www.hispananuevasalud.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-11-24 · 780 impr.
+- [x] https://www.hispananuevasalud.com/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-10-11 · 698 impr.
+- [x] https://www.hispananuevasalud.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-11-29 · 687 impr.
+- [x] https://www.hispananuevasalud.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-11-26 · indexada · pedida 2026-10-06 · 532 impr.
 
 ## Tanda 137
 
