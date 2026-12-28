@@ -6,89 +6,74 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispananuevasalud.com/` (prefijo de URL), cuenta **clinicahispananuevasalud@gmail.com**. Límite: 10 peticiones al día.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-27; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 82 de 114 URLs del sitemap indexadas · 32 sin indexar (12 descubierta sin indexar · 10 desconocida · 8 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-28; URL Inspection API, datos de hoy 2026-12-28):** 84 de 114 URLs del sitemap indexadas · 30 sin indexar (14 descubierta sin indexar · 8 rastreada sin indexar · 8 desconocida).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 53 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 45 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 136 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
+## Tanda 137  📨 ENVIADA 28/12/2026
 
-- [x] https://www.hispananuevasalud.com/services/extraccion-implantes  — cambiada 2026-12-25
-- [x] https://www.hispananuevasalud.com/services/examenes-sangre  — cambiada 2026-12-25
-- [x] https://www.hispananuevasalud.com/services/ultrasonido  — cambiada 2026-12-25
-- [x] https://www.hispananuevasalud.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · 1826 impr.
-- [x] https://www.hispananuevasalud.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-06 · indexada · pedida 2026-10-05 · 1469 impr.
-- [x] https://www.hispananuevasalud.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-12 · indexada · pedida 2026-10-29 · 1272 impr.
-- [x] https://www.hispananuevasalud.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-11-24 · 780 impr.
-- [x] https://www.hispananuevasalud.com/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-10-11 · 698 impr.
-- [x] https://www.hispananuevasalud.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-11-29 · 687 impr.
-- [x] https://www.hispananuevasalud.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-11-26 · indexada · pedida 2026-10-06 · 532 impr.
-
-## Tanda 137
-
-- [ ] https://www.hispananuevasalud.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-10-06 · 348 impr.
-- [ ] https://www.hispananuevasalud.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-11-27 · indexada · pedida 2026-10-06 · 251 impr.
-- [ ] https://www.hispananuevasalud.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-10-29 · 224 impr.
-
-## Tanda 138
-
-- [ ] https://www.hispananuevasalud.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-10-06 · 169 impr.
-- [ ] https://www.hispananuevasalud.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-10-06 · 110 impr.
+- [ ] https://www.hispananuevasalud.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-11-27 · indexada · pedida 2026-10-06 · 256 impr.
+- [ ] https://www.hispananuevasalud.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-10-29 · 245 impr.
+- [ ] https://www.hispananuevasalud.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-10-06 · 180 impr.
+- [ ] https://www.hispananuevasalud.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-10-06 · 114 impr.
 - [ ] https://www.hispananuevasalud.com/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-10-06 · 23 impr.
-- [ ] https://www.hispananuevasalud.com/blog  — cambiada 2026-12-24 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 13 impr.
-- [ ] https://www.hispananuevasalud.com/services/anticonceptivos  — cambiada 2026-12-25 · desconocida · pedida 2026-10-25 · 0 impr.
+- [ ] https://www.hispananuevasalud.com/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-25 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/cirugias-menores  — cambiada 2026-12-25 · desconocida · pedida 2026-10-11 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/curacion-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-10-11 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-11 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-11 · 0 impr.
-
-## Tanda 139
-
-- [ ] https://www.hispananuevasalud.com/services/infecciones-urinarias  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/salud-hombre  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/sueros-vitaminados  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/tiroides  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/vacunas  — cambiada 2026-12-25 · desconocida · pedida 2026-10-13 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-07 · indexada · 243 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-10-31 · 77 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · 54 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-10-23 · indexada · pedida 2026-10-25 · 54 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-11-24 · 49 impr.
-
-## Tanda 140
-
-- [ ] https://www.hispananuevasalud.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 44 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · 41 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-11-29 · 28 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · pedida 2026-11-24 · 21 impr.
-- [ ] https://www.hispananuevasalud.com/en/blog  — cambiada 2026-12-24 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 19 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 12 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 6 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-11-26 · indexada · pedida 2026-10-31 · 5 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-08-22 · indexada · 4 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · 3 impr.
-
-## Tanda 141
-
-- [ ] https://www.hispananuevasalud.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · 3 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · pedida 2026-10-31 · 2 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/cirugias-menores  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · desconocida · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-19 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-31 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-03 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/suturas-heridas  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
 
 ## Tanda 142
 
+- [ ] https://www.hispananuevasalud.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-25 · indexada · pedida 2026-10-06 · 349 impr.
+
+## Tanda 138
+
+- [ ] https://www.hispananuevasalud.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-11 · 0 impr.
+- [ ] https://www.hispananuevasalud.com/services/infecciones-urinarias  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
+- [ ] https://www.hispananuevasalud.com/services/salud-hombre  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
+- [ ] https://www.hispananuevasalud.com/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
+- [ ] https://www.hispananuevasalud.com/services/tiroides  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
+- [ ] https://www.hispananuevasalud.com/services/vacunas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-13 · 0 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-07 · indexada · 285 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-10-31 · 96 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · 67 impr.
+
+## Tanda 139
+
+- [ ] https://www.hispananuevasalud.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-10-23 · indexada · pedida 2026-10-25 · 55 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-11-24 · 45 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · 42 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-11-29 · 40 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 40 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · pedida 2026-11-24 · 21 impr.
+- [ ] https://www.hispananuevasalud.com/en/blog  — cambiada 2026-12-24 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 20 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-11-26 · indexada · pedida 2026-10-31 · 10 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 9 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 5 impr.
+
+## Tanda 140
+
+- [ ] https://www.hispananuevasalud.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-08-22 · indexada · 4 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · 3 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · 2 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · pedida 2026-10-31 · 2 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/cirugias-menores  — cambiada 2026-12-25 · desconocida · 0 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · 0 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-19 · 0 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-31 · 0 impr.
+
+## Tanda 141
+
+- [ ] https://www.hispananuevasalud.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-03 · 0 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/suturas-heridas  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/tiroides  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/ultrasonido  — cambiada 2026-12-25 · desconocida · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · desconocida · 0 impr.
+- [ ] https://www.hispananuevasalud.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-09-25 · rastreada 2026-09-30 · rastreada sin indexar · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
@@ -437,3 +422,16 @@ Al pedir una tanda: marcar las casillas y poner `✅ PEDIDA dd/mm/aaaa` en su en
 - [x] https://www.hispananuevasalud.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-25
 - [x] https://www.hispananuevasalud.com/en/walk-in  — cambiada 2026-12-25
 - [x] https://www.hispananuevasalud.com/en/services  — cambiada 2026-12-25
+
+## Tanda 136 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
+
+- [x] https://www.hispananuevasalud.com/services/extraccion-implantes  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/services/examenes-sangre  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/services/ultrasonido  — cambiada 2026-12-25
+- [x] https://www.hispananuevasalud.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · 1826 impr.
+- [x] https://www.hispananuevasalud.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-06 · indexada · pedida 2026-10-05 · 1469 impr.
+- [x] https://www.hispananuevasalud.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-12 · indexada · pedida 2026-10-29 · 1272 impr.
+- [x] https://www.hispananuevasalud.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-11-24 · 780 impr.
+- [x] https://www.hispananuevasalud.com/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-10-11 · 698 impr.
+- [x] https://www.hispananuevasalud.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-11-29 · 687 impr.
+- [x] https://www.hispananuevasalud.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-11-26 · indexada · pedida 2026-10-06 · 532 impr.
