@@ -12,18 +12,18 @@ Propiedad: `https://www.hispananuevasalud.com/` (prefijo de URL), cuenta **clini
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 137  📨 ENVIADA 28/12/2026
+## Tanda 137  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
-- [ ] https://www.hispananuevasalud.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-11-27 · indexada · pedida 2026-10-06 · 256 impr.
-- [ ] https://www.hispananuevasalud.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-10-29 · 245 impr.
-- [ ] https://www.hispananuevasalud.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-10-06 · 180 impr.
-- [ ] https://www.hispananuevasalud.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-10-06 · 114 impr.
-- [ ] https://www.hispananuevasalud.com/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-10-06 · 23 impr.
-- [ ] https://www.hispananuevasalud.com/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-25 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/cirugias-menores  — cambiada 2026-12-25 · desconocida · pedida 2026-10-11 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/curacion-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-10-11 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-11 · 0 impr.
+- [x] https://www.hispananuevasalud.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-11-27 · indexada · pedida 2026-10-06 · 256 impr.
+- [x] https://www.hispananuevasalud.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-10-29 · 245 impr.
+- [x] https://www.hispananuevasalud.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-10-06 · 180 impr.
+- [x] https://www.hispananuevasalud.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-10-06 · 114 impr.
+- [x] https://www.hispananuevasalud.com/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-10-06 · 23 impr.
+- [x] https://www.hispananuevasalud.com/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-25 · 0 impr.
+- [x] https://www.hispananuevasalud.com/services/cirugias-menores  — cambiada 2026-12-25 · desconocida · pedida 2026-10-11 · 0 impr.
+- [x] https://www.hispananuevasalud.com/services/curacion-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-10-11 · 0 impr.
+- [x] https://www.hispananuevasalud.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
+- [x] https://www.hispananuevasalud.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-11 · 0 impr.
 
 ## Tanda 142
 
