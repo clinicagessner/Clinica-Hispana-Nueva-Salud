@@ -4,6 +4,26 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Letra provisional mientras cargan Gabarito y Figtree (src/fonts). Arial con las
+   medidas que ponía next/font/google, para que el texto no salte al llegar la fuente. */
+@font-face {
+  font-family: "Gabarito Fallback";
+  src: local("Arial");
+  ascent-override: 94.81%;
+  descent-override: 26.22%;
+  line-gap-override: 0%;
+  size-adjust: 99.15%;
+}
+
+@font-face {
+  font-family: "Figtree Fallback";
+  src: local("Arial");
+  ascent-override: 94.32%;
+  descent-override: 24.82%;
+  line-gap-override: 0%;
+  size-adjust: 100.72%;
+}
+
 /* ────────────────────────────────────────────────────────────
    Paleta de marca Clínica Hispana Nueva Salud
    (derivada del logo: azul "Nueva Salud" + rojo "Clínica Hispana")
