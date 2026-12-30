@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispananuevasalud.com/` (prefijo de URL), cuenta **clinicahispananuevasalud@gmail.com**. Límite: 10 peticiones al día.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-29; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 84 de 114 URLs del sitemap indexadas · 30 sin indexar (14 descubierta sin indexar · 8 rastreada sin indexar · 8 desconocida).
+**Estado (actualizado 2026-12-30; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 84 de 114 URLs del sitemap indexadas · 30 sin indexar (14 descubierta sin indexar · 8 rastreada sin indexar · 8 desconocida).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 35 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 25 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 6 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 138  📨 ENVIADA 29/12/2026
+## Tanda 138  📨 ENVIADA 30/12/2026
 
 - [ ] https://www.hispananuevasalud.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-11 · 0 impr.
 - [ ] https://www.hispananuevasalud.com/services/infecciones-urinarias  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
@@ -26,12 +26,9 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispananuevasalud.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · 67 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-10-23 · indexada · pedida 2026-10-25 · 55 impr.
 
-## Tanda 142
-
-- [ ] https://www.hispananuevasalud.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-25 · indexada · pedida 2026-10-06 · 349 impr.
-
 ## Tanda 139
 
+- [ ] https://www.hispananuevasalud.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-25 · indexada · pedida 2026-10-06 · 349 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-11-24 · 45 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · 42 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-11-29 · 40 impr.
