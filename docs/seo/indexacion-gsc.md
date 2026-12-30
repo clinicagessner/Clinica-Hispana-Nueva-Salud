@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 6 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 138  📨 ENVIADA 30/12/2026
+## Tanda 138  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
 
-- [ ] https://www.hispananuevasalud.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-11 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/infecciones-urinarias  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/salud-hombre  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/tiroides  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/services/vacunas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-13 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-07 · indexada · 285 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-10-31 · 96 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · 67 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-10-23 · indexada · pedida 2026-10-25 · 55 impr.
+- [x] https://www.hispananuevasalud.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-11 · 0 impr.
+- [x] https://www.hispananuevasalud.com/services/infecciones-urinarias  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
+- [x] https://www.hispananuevasalud.com/services/salud-hombre  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
+- [x] https://www.hispananuevasalud.com/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-15 · 0 impr.
+- [x] https://www.hispananuevasalud.com/services/tiroides  — cambiada 2026-12-25 · desconocida · pedida 2026-11-15 · 0 impr.
+- [x] https://www.hispananuevasalud.com/services/vacunas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-13 · 0 impr.
+- [x] https://www.hispananuevasalud.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-07 · indexada · 285 impr.
+- [x] https://www.hispananuevasalud.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-10-31 · 96 impr.
+- [x] https://www.hispananuevasalud.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · 67 impr.
+- [x] https://www.hispananuevasalud.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-10-23 · indexada · pedida 2026-10-25 · 55 impr.
 
 ## Tanda 139
 
