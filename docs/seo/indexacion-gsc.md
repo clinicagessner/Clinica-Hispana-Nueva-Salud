@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 12 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 139  📨 ENVIADA 31/12/2026
+## Tanda 139  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.hispananuevasalud.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-11-24 · 45 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · 42 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-11-29 · 40 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 40 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · pedida 2026-11-24 · 21 impr.
-- [ ] https://www.hispananuevasalud.com/en/blog  — cambiada 2026-12-24 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 20 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-11-26 · indexada · pedida 2026-10-31 · 10 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 9 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 5 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-08-22 · indexada · 4 impr.
+- [x] https://www.hispananuevasalud.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-11-24 · 45 impr.
+- [x] https://www.hispananuevasalud.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-10-30 · indexada · 42 impr.
+- [x] https://www.hispananuevasalud.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-11-29 · 40 impr.
+- [x] https://www.hispananuevasalud.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 40 impr.
+- [x] https://www.hispananuevasalud.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · pedida 2026-11-24 · 21 impr.
+- [x] https://www.hispananuevasalud.com/en/blog  — cambiada 2026-12-24 · rastreada 2026-12-14 · indexada · pedida 2026-12-14 · 20 impr.
+- [x] https://www.hispananuevasalud.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-11-26 · indexada · pedida 2026-10-31 · 10 impr.
+- [x] https://www.hispananuevasalud.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 9 impr.
+- [x] https://www.hispananuevasalud.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 5 impr.
+- [x] https://www.hispananuevasalud.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-08-22 · indexada · 4 impr.
 
 ## Tanda 142
 
