@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 140  📨 ENVIADA 01/01/2027
 
+- [ ] https://www.hispananuevasalud.com/blog/ronquera-voz-perdida-laringitis-invierno  — post nuevo 2027-01-01 (blog semanal)
+- [ ] https://www.hispananuevasalud.com/en/blog/ronquera-voz-perdida-laringitis-invierno  — post nuevo 2027-01-01 (blog semanal)
 - [ ] https://www.hispananuevasalud.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · 3 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · 2 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · pedida 2026-10-31 · 2 impr.
@@ -23,8 +25,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispananuevasalud.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-19 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-31 · 0 impr.
-- [ ] https://www.hispananuevasalud.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-03 · 0 impr.
+## Tanda 143 — cambios del 2027-01-01 (devueltas de la tanda enviada el 01/01 para dejar sitio al post nuevo)
+
+- [ ] https://www.hispananuevasalud.com/en/services/salud-hombre  — cambiada 2027-01-01
+- [ ] https://www.hispananuevasalud.com/en/services/sueros-vitaminados  — cambiada 2027-01-01
 
 ## Tanda 142
 
