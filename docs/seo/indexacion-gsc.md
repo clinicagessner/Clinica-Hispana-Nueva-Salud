@@ -6,43 +6,25 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispananuevasalud.com/` (prefijo de URL), cuenta **clinicahispananuevasalud@gmail.com**. Límite: 10 peticiones al día.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2027-01-01; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 84 de 114 URLs del sitemap indexadas · 30 sin indexar (14 descubierta sin indexar · 8 rastreada sin indexar · 8 desconocida).
+**Estado (actualizado 2027-01-02; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 84 de 116 URLs del sitemap indexadas · 32 sin indexar (14 descubierta sin indexar · 8 rastreada sin indexar · 8 desconocida · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 15 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-15 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
+21 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 140  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
-
-- [x] https://www.hispananuevasalud.com/blog/ronquera-voz-perdida-laringitis-invierno  — post nuevo 2027-01-01 (blog semanal)
-- [x] https://www.hispananuevasalud.com/en/blog/ronquera-voz-perdida-laringitis-invierno  — post nuevo 2027-01-01 (blog semanal)
-- [x] https://www.hispananuevasalud.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · 3 impr.
-- [x] https://www.hispananuevasalud.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · 2 impr.
-- [x] https://www.hispananuevasalud.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · pedida 2026-10-31 · 2 impr.
-- [x] https://www.hispananuevasalud.com/en/services/cirugias-menores  — cambiada 2026-12-25 · desconocida · 0 impr.
-- [x] https://www.hispananuevasalud.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
-- [x] https://www.hispananuevasalud.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
-- [x] https://www.hispananuevasalud.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · 0 impr.
-- [x] https://www.hispananuevasalud.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-19 · 0 impr.
-## Tanda 143 — cambios del 2027-01-01 (devueltas de la tanda enviada el 01/01 para dejar sitio al post nuevo)
+## Tanda 143 — cambios del 2027-01-01 (devueltas de la tanda enviada el 01/01 para dejar sitio al post nuevo)  📨 ENVIADA 02/01/2027
 
 - [ ] https://www.hispananuevasalud.com/en/services/salud-hombre  — cambiada 2027-01-01
 - [ ] https://www.hispananuevasalud.com/en/services/sueros-vitaminados  — cambiada 2027-01-01
-
-## Tanda 144 — cambios del 2027-01-02 (devueltas por error de GSC el 01/01)
-
 - [ ] https://www.hispananuevasalud.com/en/services/examen-alcohol-drogas  — cambiada 2027-01-02
 - [ ] https://www.hispananuevasalud.com/en/services/examen-heces  — cambiada 2027-01-02
 - [ ] https://www.hispananuevasalud.com/en/services/infecciones-urinarias  — cambiada 2027-01-02
 - [ ] https://www.hispananuevasalud.com/en/services/prueba-strep  — cambiada 2027-01-02
 
-## Tanda 142
+## Tanda 145
 
 - [ ] https://www.hispananuevasalud.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-12-25 · indexada · pedida 2026-10-06 · 349 impr.
-
-## Tanda 141
-
 - [ ] https://www.hispananuevasalud.com/en/services/suturas-heridas  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/tiroides  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispananuevasalud.com/en/services/ultrasonido  — cambiada 2026-12-25 · desconocida · pedida 2026-12-03 · 0 impr.
@@ -447,3 +429,16 @@ Al pedir una tanda: marcar las casillas y poner `✅ PEDIDA dd/mm/aaaa` en su en
 - [x] https://www.hispananuevasalud.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 9 impr.
 - [x] https://www.hispananuevasalud.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · 5 impr.
 - [x] https://www.hispananuevasalud.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-08-22 · indexada · 4 impr.
+
+## Tanda 140  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
+
+- [x] https://www.hispananuevasalud.com/blog/ronquera-voz-perdida-laringitis-invierno  — post nuevo 2027-01-01 (blog semanal)
+- [x] https://www.hispananuevasalud.com/en/blog/ronquera-voz-perdida-laringitis-invierno  — post nuevo 2027-01-01 (blog semanal)
+- [x] https://www.hispananuevasalud.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · 3 impr.
+- [x] https://www.hispananuevasalud.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · 2 impr.
+- [x] https://www.hispananuevasalud.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · pedida 2026-10-31 · 2 impr.
+- [x] https://www.hispananuevasalud.com/en/services/cirugias-menores  — cambiada 2026-12-25 · desconocida · 0 impr.
+- [x] https://www.hispananuevasalud.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
+- [x] https://www.hispananuevasalud.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
+- [x] https://www.hispananuevasalud.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · 0 impr.
+- [x] https://www.hispananuevasalud.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-19 · 0 impr.
