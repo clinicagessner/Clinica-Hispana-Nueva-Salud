@@ -13,14 +13,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 21 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 143 — cambios del 2027-01-01 (devueltas de la tanda enviada el 01/01 para dejar sitio al post nuevo)  📨 ENVIADA 02/01/2027
+## Tanda 143 — cambios del 2027-01-01 (devueltas de la tanda enviada el 01/01 para dejar sitio al post nuevo)  📨 ENVIADA 02/01/2027  ✅ PEDIDA 02/01/2027
 
-- [ ] https://www.hispananuevasalud.com/en/services/salud-hombre  — cambiada 2027-01-01
-- [ ] https://www.hispananuevasalud.com/en/services/sueros-vitaminados  — cambiada 2027-01-01
-- [ ] https://www.hispananuevasalud.com/en/services/examen-alcohol-drogas  — cambiada 2027-01-02
-- [ ] https://www.hispananuevasalud.com/en/services/examen-heces  — cambiada 2027-01-02
-- [ ] https://www.hispananuevasalud.com/en/services/infecciones-urinarias  — cambiada 2027-01-02
-- [ ] https://www.hispananuevasalud.com/en/services/prueba-strep  — cambiada 2027-01-02
+- [x] https://www.hispananuevasalud.com/en/services/salud-hombre  — cambiada 2027-01-01
+- [x] https://www.hispananuevasalud.com/en/services/sueros-vitaminados  — cambiada 2027-01-01
+- [x] https://www.hispananuevasalud.com/en/services/examen-alcohol-drogas  — cambiada 2027-01-02
+- [x] https://www.hispananuevasalud.com/en/services/examen-heces  — cambiada 2027-01-02
+- [x] https://www.hispananuevasalud.com/en/services/infecciones-urinarias  — cambiada 2027-01-02
+- [x] https://www.hispananuevasalud.com/en/services/prueba-strep  — cambiada 2027-01-02
 
 ## Tanda 145
 
